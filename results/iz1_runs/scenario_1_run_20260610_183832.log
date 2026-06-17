@@ -1,0 +1,235 @@
+MASArchitectExpert web run log
+========================================================================
+Scenario: 1 / Роботизированный склад
+Mode: clips-run
+OK: True
+Return code: 0
+Elapsed ms: 10.34
+Command: ['D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe', '-f2', '_web_scenario_1_batch.clp']
+CWD: D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\02_ИЗ1_Экспертная_система
+Batch file: D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\results\iz1_runs\scenario_1_run_20260610_183832.clp
+Comparison: Совпадение строк с контрольным выводом: 100.0%.
+
+SUMMARY
+------------------------------------------------------------------------
+{
+  "architecture": "decentralized",
+  "agent_type": "hybrid",
+  "coordination": "contract-net",
+  "recommendations": [
+    {
+      "tag": "architecture",
+      "value": "decentralized",
+      "reason": "High fault tolerance is better supported by decentralization.",
+      "text": "[architecture] decentralized - High fault tolerance is better supported by decentralization."
+    },
+    {
+      "tag": "architecture",
+      "value": "decentralized",
+      "reason": "Dynamic distributed tasks require local decision making.",
+      "text": "[architecture] decentralized - Dynamic distributed tasks require local decision making."
+    },
+    {
+      "tag": "mitigation",
+      "value": "local-decision-making",
+      "reason": "Agents should make local decisions when the environment changes quickly.",
+      "text": "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+    },
+    {
+      "tag": "agent-type",
+      "value": "reactive",
+      "reason": "Dynamic real-time environments require fast reactions.",
+      "text": "[agent-type] reactive - Dynamic real-time environments require fast reactions."
+    },
+    {
+      "tag": "architecture",
+      "value": "hierarchical",
+      "reason": "Large task distribution can be organized through levels and groups.",
+      "text": "[architecture] hierarchical - Large task distribution can be organized through levels and groups."
+    },
+    {
+      "tag": "architecture",
+      "value": "decentralized",
+      "reason": "Many agents and high fault tolerance reduce dependency on one node.",
+      "text": "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node."
+    },
+    {
+      "tag": "coordination",
+      "value": "blackboard",
+      "reason": "Blackboard coordination can reduce direct pairwise communication.",
+      "text": "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication."
+    },
+    {
+      "tag": "mitigation",
+      "value": "agent-groups",
+      "reason": "Group agents into local clusters to reduce communication load.",
+      "text": "[mitigation] agent-groups - Group agents into local clusters to reduce communication load."
+    },
+    {
+      "tag": "coordination",
+      "value": "cooperative",
+      "reason": "Common goals require cooperative coordination.",
+      "text": "[coordination] cooperative - Common goals require cooperative coordination."
+    },
+    {
+      "tag": "agent-type",
+      "value": "intelligent",
+      "reason": "Planning requires internal reasoning and goal analysis.",
+      "text": "[agent-type] intelligent - Planning requires internal reasoning and goal analysis."
+    },
+    {
+      "tag": "agent-type",
+      "value": "hybrid",
+      "reason": "The system needs both quick reactions and planning.",
+      "text": "[agent-type] hybrid - The system needs both quick reactions and planning."
+    },
+    {
+      "tag": "agent-type",
+      "value": "hybrid-agent-architecture",
+      "reason": "Complex behaviour combines learning, planning and reactive execution.",
+      "text": "[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution."
+    },
+    {
+      "tag": "agent-type",
+      "value": "adaptive",
+      "reason": "Learning requirement indicates adaptive agent behaviour.",
+      "text": "[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour."
+    },
+    {
+      "tag": "coordination",
+      "value": "contract-net",
+      "reason": "Contract net protocol is suitable for task allocation.",
+      "text": "[coordination] contract-net - Contract net protocol is suitable for task allocation."
+    },
+    {
+      "tag": "coordination",
+      "value": "auction",
+      "reason": "Resource conflicts can be resolved by auction mechanisms.",
+      "text": "[coordination] auction - Resource conflicts can be resolved by auction mechanisms."
+    },
+    {
+      "tag": "mitigation",
+      "value": "negotiation-protocol",
+      "reason": "Use negotiation rules and priorities for shared resources.",
+      "text": "[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources."
+    },
+    {
+      "tag": "communication-protocol",
+      "value": "fipa-acl",
+      "reason": "Required communication should use a standardized message protocol.",
+      "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+    }
+  ],
+  "risks": [
+    {
+      "tag": "high",
+      "value": "communication-overload",
+      "reason": "Many agents with intensive communication can overload channels.",
+      "text": "[high] communication-overload - Many agents with intensive communication can overload channels."
+    },
+    {
+      "tag": "medium",
+      "value": "resource-deadlock",
+      "reason": "Shared resource conflicts can lead to deadlock or waiting cycles.",
+      "text": "[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles."
+    }
+  ],
+  "explanations": [
+    "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+    "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+    "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+    "End of report"
+  ],
+  "recommendation_count": 17,
+  "risk_count": 2,
+  "explanation_count": 4
+}
+
+STDOUT
+------------------------------------------------------------------------
+%%%%%%:!!!!!!!!!!!**********************************
+$
+
+MASArchitectExpert report
+------------------------------------------------------------
+INPUT PROBLEM
+------------------------------------------------------------
+Name: warehouse_robots
+Environment: dynamic
+Agent count: many
+Coordination requirement: distributed
+Goals: common
+Communication: intensive
+Resource conflict: yes
+Real-time requirement: yes
+Fault tolerance: high
+Learning needed: yes
+Human control: partial
+Planning needed: yes
+Task distribution: high
+------------------------------------------------------------
+SCORE TABLE
+------------------------------------------------------------
+Architecture scores:
+  centralized: 0
+  decentralized: 9
+  hierarchical: 4
+  hybrid: 0
+Agent type scores:
+  reactive: 4
+  intelligent: 4
+  bdi: 0
+  hybrid: 6
+  adaptive: 5
+Coordination scores:
+  cooperative: 3
+  contract-net: 4
+  auction: 4
+  blackboard: 3
+  direct-message: 0
+  negotiation: 0
+Protocol scores:
+  fipa-acl: 3
+------------------------------------------------------------
+FINAL DECISION
+------------------------------------------------------------
+Recommended architecture: decentralized
+Recommended agent type: hybrid
+Recommended coordination: contract-net
+------------------------------------------------------------
+RECOMMENDATIONS
+------------------------------------------------------------
+[architecture] decentralized - High fault tolerance is better supported by decentralization.
+[architecture] decentralized - Dynamic distributed tasks require local decision making.
+[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.
+[agent-type] reactive - Dynamic real-time environments require fast reactions.
+[architecture] hierarchical - Large task distribution can be organized through levels and groups.
+[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.
+[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.
+[mitigation] agent-groups - Group agents into local clusters to reduce communication load.
+[coordination] cooperative - Common goals require cooperative coordination.
+[agent-type] intelligent - Planning requires internal reasoning and goal analysis.
+[agent-type] hybrid - The system needs both quick reactions and planning.
+[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution.
+[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour.
+[coordination] contract-net - Contract net protocol is suitable for task allocation.
+[coordination] auction - Resource conflicts can be resolved by auction mechanisms.
+[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources.
+[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.
+------------------------------------------------------------
+RISKS
+------------------------------------------------------------
+[high] communication-overload - Many agents with intensive communication can overload channels.
+[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles.
+------------------------------------------------------------
+EXPLANATIONS
+------------------------------------------------------------
+- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.
+- The final architecture, agent type and coordination method are selected by maximum accumulated score.
+- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.
+------------------------------------------------------------
+End of report
+
+
+STDERR
+------------------------------------------------------------------------

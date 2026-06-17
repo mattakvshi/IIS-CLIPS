@@ -1,0 +1,5 @@
+﻿id;scenario;mode;ok;match;ratio;architecture;agent_type;coordination;log_file
+1;Роботизированный склад;clips-trace-run;True;True;1.0;decentralized;hybrid;contract-net;D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\results\iz1_runs\scenario_1_trace_20260610_183801.log
+2;Мониторинг датчиков;clips-trace-run;True;True;1.0;decentralized;reactive;cooperative;D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\results\iz1_runs\scenario_2_trace_20260610_183804.log
+3;Распределение задач;clips-trace-run;True;True;1.0;hybrid;intelligent;contract-net;D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\results\iz1_runs\scenario_3_trace_20260610_183804.log
+4;Торговая площадка;clips-trace-run;True;True;1.0;decentralized;adaptive;auction;D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\results\iz1_runs\scenario_4_trace_20260610_183804.log

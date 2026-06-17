@@ -1,0 +1,5 @@
+﻿id;scenario;mode;ok;match;ratio;architecture;agent_type;coordination;log_file
+1;Роботизированный склад;control-output;False;True;1.0;decentralized;hybrid;contract-net;
+2;Мониторинг датчиков;control-output;False;True;1.0;decentralized;reactive;cooperative;
+3;Распределение задач;control-output;False;True;1.0;hybrid;intelligent;contract-net;
+4;Торговая площадка;control-output;False;True;1.0;decentralized;adaptive;auction;

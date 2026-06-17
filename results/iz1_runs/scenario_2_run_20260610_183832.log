@@ -1,0 +1,172 @@
+MASArchitectExpert web run log
+========================================================================
+Scenario: 2 / Мониторинг датчиков
+Mode: clips-run
+OK: True
+Return code: 0
+Elapsed ms: 9.28
+Command: ['D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe', '-f2', '_web_scenario_2_batch.clp']
+CWD: D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\02_ИЗ1_Экспертная_система
+Batch file: D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\results\iz1_runs\scenario_2_run_20260610_183832.clp
+Comparison: Совпадение строк с контрольным выводом: 100.0%.
+
+SUMMARY
+------------------------------------------------------------------------
+{
+  "architecture": "decentralized",
+  "agent_type": "reactive",
+  "coordination": "cooperative",
+  "recommendations": [
+    {
+      "tag": "architecture",
+      "value": "decentralized",
+      "reason": "High fault tolerance is better supported by decentralization.",
+      "text": "[architecture] decentralized - High fault tolerance is better supported by decentralization."
+    },
+    {
+      "tag": "architecture",
+      "value": "decentralized",
+      "reason": "Dynamic distributed tasks require local decision making.",
+      "text": "[architecture] decentralized - Dynamic distributed tasks require local decision making."
+    },
+    {
+      "tag": "mitigation",
+      "value": "local-decision-making",
+      "reason": "Agents should make local decisions when the environment changes quickly.",
+      "text": "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+    },
+    {
+      "tag": "agent-type",
+      "value": "reactive",
+      "reason": "Dynamic real-time environments require fast reactions.",
+      "text": "[agent-type] reactive - Dynamic real-time environments require fast reactions."
+    },
+    {
+      "tag": "architecture",
+      "value": "decentralized",
+      "reason": "Many agents and high fault tolerance reduce dependency on one node.",
+      "text": "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node."
+    },
+    {
+      "tag": "coordination",
+      "value": "blackboard",
+      "reason": "Blackboard coordination can reduce direct pairwise communication.",
+      "text": "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication."
+    },
+    {
+      "tag": "mitigation",
+      "value": "agent-groups",
+      "reason": "Group agents into local clusters to reduce communication load.",
+      "text": "[mitigation] agent-groups - Group agents into local clusters to reduce communication load."
+    },
+    {
+      "tag": "coordination",
+      "value": "cooperative",
+      "reason": "Common goals require cooperative coordination.",
+      "text": "[coordination] cooperative - Common goals require cooperative coordination."
+    },
+    {
+      "tag": "communication-protocol",
+      "value": "fipa-acl",
+      "reason": "Required communication should use a standardized message protocol.",
+      "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+    }
+  ],
+  "risks": [
+    {
+      "tag": "high",
+      "value": "communication-overload",
+      "reason": "Many agents with intensive communication can overload channels.",
+      "text": "[high] communication-overload - Many agents with intensive communication can overload channels."
+    }
+  ],
+  "explanations": [
+    "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+    "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+    "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+    "End of report"
+  ],
+  "recommendation_count": 9,
+  "risk_count": 1,
+  "explanation_count": 4
+}
+
+STDOUT
+------------------------------------------------------------------------
+%%%%%%:!!!!!!!!!!!**********************************
+$
+
+MASArchitectExpert report
+------------------------------------------------------------
+INPUT PROBLEM
+------------------------------------------------------------
+Name: sensor_monitoring
+Environment: dynamic
+Agent count: many
+Coordination requirement: distributed
+Goals: common
+Communication: intensive
+Resource conflict: no
+Real-time requirement: yes
+Fault tolerance: high
+Learning needed: useful
+Human control: partial
+Planning needed: no
+Task distribution: medium
+------------------------------------------------------------
+SCORE TABLE
+------------------------------------------------------------
+Architecture scores:
+  centralized: 0
+  decentralized: 9
+  hierarchical: 0
+  hybrid: 0
+Agent type scores:
+  reactive: 4
+  intelligent: 0
+  bdi: 0
+  hybrid: 0
+  adaptive: 0
+Coordination scores:
+  cooperative: 3
+  contract-net: 0
+  auction: 0
+  blackboard: 3
+  direct-message: 0
+  negotiation: 0
+Protocol scores:
+  fipa-acl: 3
+------------------------------------------------------------
+FINAL DECISION
+------------------------------------------------------------
+Recommended architecture: decentralized
+Recommended agent type: reactive
+Recommended coordination: cooperative
+------------------------------------------------------------
+RECOMMENDATIONS
+------------------------------------------------------------
+[architecture] decentralized - High fault tolerance is better supported by decentralization.
+[architecture] decentralized - Dynamic distributed tasks require local decision making.
+[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.
+[agent-type] reactive - Dynamic real-time environments require fast reactions.
+[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.
+[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.
+[mitigation] agent-groups - Group agents into local clusters to reduce communication load.
+[coordination] cooperative - Common goals require cooperative coordination.
+[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.
+------------------------------------------------------------
+RISKS
+------------------------------------------------------------
+[high] communication-overload - Many agents with intensive communication can overload channels.
+------------------------------------------------------------
+EXPLANATIONS
+------------------------------------------------------------
+- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.
+- The final architecture, agent type and coordination method are selected by maximum accumulated score.
+- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.
+------------------------------------------------------------
+End of report
+
+
+STDERR
+------------------------------------------------------------------------

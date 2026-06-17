@@ -1,0 +1,1931 @@
+{
+  "items": [
+    {
+      "ok": false,
+      "mode": "control-output",
+      "scenario": {
+        "id": 1,
+        "slug": "warehouse",
+        "title": "Роботизированный склад",
+        "subtitle": "Много агентов, динамическая среда, высокая координация и конфликт ресурсов.",
+        "scenario_file": "scenario_1_warehouse.clp",
+        "run_file": "run_scenario_1_warehouse.txt",
+        "control_file": "control_run_scenario_1_warehouse.txt",
+        "accent": "mint"
+      },
+      "stdout": "MASArchitectExpert report\n------------------------------------------------------------\nINPUT PROBLEM\n------------------------------------------------------------\nName: warehouse_robots\nEnvironment: dynamic\nAgent count: many\nCoordination requirement: distributed\nGoals: common\nCommunication: intensive\nResource conflict: yes\nReal-time requirement: yes\nFault tolerance: high\nLearning needed: yes\nHuman control: partial\nPlanning needed: yes\nTask distribution: high\n------------------------------------------------------------\nSCORE TABLE\n------------------------------------------------------------\nArchitecture scores:\n  centralized: 0\n  decentralized: 9\n  hierarchical: 4\n  hybrid: 0\nAgent type scores:\n  reactive: 4\n  intelligent: 4\n  bdi: 0\n  hybrid: 6\n  adaptive: 5\nCoordination scores:\n  cooperative: 3\n  contract-net: 4\n  auction: 4\n  blackboard: 3\n  direct-message: 0\n  negotiation: 0\nProtocol scores:\n  fipa-acl: 3\n------------------------------------------------------------\nFINAL DECISION\n------------------------------------------------------------\nRecommended architecture: decentralized\nRecommended agent type: hybrid\nRecommended coordination: contract-net\n------------------------------------------------------------\nRECOMMENDATIONS\n------------------------------------------------------------\n[architecture] decentralized - High fault tolerance is better supported by decentralization.\n[architecture] decentralized - Dynamic distributed tasks require local decision making.\n[architecture] hierarchical - Large task distribution can be organized through levels and groups.\n[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.\n[agent-type] reactive - Dynamic real-time environments require fast reactions.\n[agent-type] intelligent - Planning requires internal reasoning and goal analysis.\n[agent-type] hybrid - The system needs both quick reactions and planning.\n[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour.\n[coordination] cooperative - Common goals require cooperative coordination.\n[coordination] contract-net - Contract net protocol is suitable for task allocation.\n[coordination] auction - Resource conflicts can be resolved by auction mechanisms.\n[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.\n[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.\n[mitigation] agent-groups - Group agents into local clusters to reduce communication load.\n[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources.\n[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.\n[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution.\n------------------------------------------------------------\nRISKS\n------------------------------------------------------------\n[high] communication-overload - Many agents with intensive communication can overload channels.\n[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles.\n------------------------------------------------------------\nEXPLANATIONS\n------------------------------------------------------------\n- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.\n- The final architecture, agent type and coordination method are selected by maximum accumulated score.\n- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.\n------------------------------------------------------------\nEnd of report\n",
+      "stderr": "",
+      "returncode": null,
+      "clips": {
+        "found": false,
+        "path": null,
+        "source": null,
+        "is_gui_like": false,
+        "candidates": [
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips64.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          }
+        ],
+        "checked": [
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips64.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips",
+          "C:\\Program Files\\CLIPS\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.4\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.40\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.31\\clips.exe",
+          "C:\\Program Files\\CLIPS\\CLIPSWin.exe",
+          "C:\\Program Files (x86)\\CLIPS\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.4\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.40\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.31\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS\\CLIPSWin.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSWin.exe"
+        ],
+        "message": "CLIPS не найден. Реальный запуск сценариев будет недоступен."
+      },
+      "log_file": null,
+      "comparison": {
+        "available": true,
+        "match": true,
+        "ratio": 1.0,
+        "message": "Вывод совпадает с контрольным после нормализации служебных строк и пробелов.",
+        "missing_lines": [],
+        "extra_lines": []
+      },
+      "summary": {
+        "architecture": "decentralized",
+        "agent_type": "hybrid",
+        "coordination": "contract-net",
+        "recommendations": [
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "High fault tolerance is better supported by decentralization.",
+            "text": "[architecture] decentralized - High fault tolerance is better supported by decentralization."
+          },
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "Dynamic distributed tasks require local decision making.",
+            "text": "[architecture] decentralized - Dynamic distributed tasks require local decision making."
+          },
+          {
+            "tag": "architecture",
+            "value": "hierarchical",
+            "reason": "Large task distribution can be organized through levels and groups.",
+            "text": "[architecture] hierarchical - Large task distribution can be organized through levels and groups."
+          },
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "Many agents and high fault tolerance reduce dependency on one node.",
+            "text": "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node."
+          },
+          {
+            "tag": "agent-type",
+            "value": "reactive",
+            "reason": "Dynamic real-time environments require fast reactions.",
+            "text": "[agent-type] reactive - Dynamic real-time environments require fast reactions."
+          },
+          {
+            "tag": "agent-type",
+            "value": "intelligent",
+            "reason": "Planning requires internal reasoning and goal analysis.",
+            "text": "[agent-type] intelligent - Planning requires internal reasoning and goal analysis."
+          },
+          {
+            "tag": "agent-type",
+            "value": "hybrid",
+            "reason": "The system needs both quick reactions and planning.",
+            "text": "[agent-type] hybrid - The system needs both quick reactions and planning."
+          },
+          {
+            "tag": "agent-type",
+            "value": "adaptive",
+            "reason": "Learning requirement indicates adaptive agent behaviour.",
+            "text": "[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour."
+          },
+          {
+            "tag": "coordination",
+            "value": "cooperative",
+            "reason": "Common goals require cooperative coordination.",
+            "text": "[coordination] cooperative - Common goals require cooperative coordination."
+          },
+          {
+            "tag": "coordination",
+            "value": "contract-net",
+            "reason": "Contract net protocol is suitable for task allocation.",
+            "text": "[coordination] contract-net - Contract net protocol is suitable for task allocation."
+          },
+          {
+            "tag": "coordination",
+            "value": "auction",
+            "reason": "Resource conflicts can be resolved by auction mechanisms.",
+            "text": "[coordination] auction - Resource conflicts can be resolved by auction mechanisms."
+          },
+          {
+            "tag": "coordination",
+            "value": "blackboard",
+            "reason": "Blackboard coordination can reduce direct pairwise communication.",
+            "text": "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication."
+          },
+          {
+            "tag": "communication-protocol",
+            "value": "fipa-acl",
+            "reason": "Required communication should use a standardized message protocol.",
+            "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+          },
+          {
+            "tag": "mitigation",
+            "value": "agent-groups",
+            "reason": "Group agents into local clusters to reduce communication load.",
+            "text": "[mitigation] agent-groups - Group agents into local clusters to reduce communication load."
+          },
+          {
+            "tag": "mitigation",
+            "value": "negotiation-protocol",
+            "reason": "Use negotiation rules and priorities for shared resources.",
+            "text": "[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources."
+          },
+          {
+            "tag": "mitigation",
+            "value": "local-decision-making",
+            "reason": "Agents should make local decisions when the environment changes quickly.",
+            "text": "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+          },
+          {
+            "tag": "agent-type",
+            "value": "hybrid-agent-architecture",
+            "reason": "Complex behaviour combines learning, planning and reactive execution.",
+            "text": "[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution."
+          }
+        ],
+        "risks": [
+          {
+            "tag": "high",
+            "value": "communication-overload",
+            "reason": "Many agents with intensive communication can overload channels.",
+            "text": "[high] communication-overload - Many agents with intensive communication can overload channels."
+          },
+          {
+            "tag": "medium",
+            "value": "resource-deadlock",
+            "reason": "Shared resource conflicts can lead to deadlock or waiting cycles.",
+            "text": "[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles."
+          }
+        ],
+        "explanations": [
+          "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+          "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+          "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+          "End of report"
+        ],
+        "recommendation_count": 17,
+        "risk_count": 2,
+        "explanation_count": 4
+      },
+      "sections": {
+        "problem": {
+          "Name": "warehouse_robots",
+          "Environment": "dynamic",
+          "Agent count": "many",
+          "Coordination requirement": "distributed",
+          "Goals": "common",
+          "Communication": "intensive",
+          "Resource conflict": "yes",
+          "Real-time requirement": "yes",
+          "Fault tolerance": "high",
+          "Learning needed": "yes",
+          "Human control": "partial",
+          "Planning needed": "yes",
+          "Task distribution": "high"
+        },
+        "score_table": {
+          "architecture": {
+            "centralized": 0,
+            "decentralized": 9,
+            "hierarchical": 4,
+            "hybrid": 0
+          },
+          "agent_type": {
+            "reactive": 4,
+            "intelligent": 4,
+            "bdi": 0,
+            "hybrid": 6,
+            "adaptive": 5
+          },
+          "coordination": {
+            "cooperative": 3,
+            "contract-net": 4,
+            "auction": 4,
+            "blackboard": 3,
+            "direct-message": 0,
+            "negotiation": 0
+          },
+          "protocol": {
+            "fipa-acl": 3
+          }
+        },
+        "final_decision": {
+          "Recommended architecture": "decentralized",
+          "Recommended agent type": "hybrid",
+          "Recommended coordination": "contract-net"
+        },
+        "recommendations": [
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "High fault tolerance is better supported by decentralization.",
+            "text": "[architecture] decentralized - High fault tolerance is better supported by decentralization."
+          },
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "Dynamic distributed tasks require local decision making.",
+            "text": "[architecture] decentralized - Dynamic distributed tasks require local decision making."
+          },
+          {
+            "tag": "architecture",
+            "value": "hierarchical",
+            "reason": "Large task distribution can be organized through levels and groups.",
+            "text": "[architecture] hierarchical - Large task distribution can be organized through levels and groups."
+          },
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "Many agents and high fault tolerance reduce dependency on one node.",
+            "text": "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node."
+          },
+          {
+            "tag": "agent-type",
+            "value": "reactive",
+            "reason": "Dynamic real-time environments require fast reactions.",
+            "text": "[agent-type] reactive - Dynamic real-time environments require fast reactions."
+          },
+          {
+            "tag": "agent-type",
+            "value": "intelligent",
+            "reason": "Planning requires internal reasoning and goal analysis.",
+            "text": "[agent-type] intelligent - Planning requires internal reasoning and goal analysis."
+          },
+          {
+            "tag": "agent-type",
+            "value": "hybrid",
+            "reason": "The system needs both quick reactions and planning.",
+            "text": "[agent-type] hybrid - The system needs both quick reactions and planning."
+          },
+          {
+            "tag": "agent-type",
+            "value": "adaptive",
+            "reason": "Learning requirement indicates adaptive agent behaviour.",
+            "text": "[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour."
+          },
+          {
+            "tag": "coordination",
+            "value": "cooperative",
+            "reason": "Common goals require cooperative coordination.",
+            "text": "[coordination] cooperative - Common goals require cooperative coordination."
+          },
+          {
+            "tag": "coordination",
+            "value": "contract-net",
+            "reason": "Contract net protocol is suitable for task allocation.",
+            "text": "[coordination] contract-net - Contract net protocol is suitable for task allocation."
+          },
+          {
+            "tag": "coordination",
+            "value": "auction",
+            "reason": "Resource conflicts can be resolved by auction mechanisms.",
+            "text": "[coordination] auction - Resource conflicts can be resolved by auction mechanisms."
+          },
+          {
+            "tag": "coordination",
+            "value": "blackboard",
+            "reason": "Blackboard coordination can reduce direct pairwise communication.",
+            "text": "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication."
+          },
+          {
+            "tag": "communication-protocol",
+            "value": "fipa-acl",
+            "reason": "Required communication should use a standardized message protocol.",
+            "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+          },
+          {
+            "tag": "mitigation",
+            "value": "agent-groups",
+            "reason": "Group agents into local clusters to reduce communication load.",
+            "text": "[mitigation] agent-groups - Group agents into local clusters to reduce communication load."
+          },
+          {
+            "tag": "mitigation",
+            "value": "negotiation-protocol",
+            "reason": "Use negotiation rules and priorities for shared resources.",
+            "text": "[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources."
+          },
+          {
+            "tag": "mitigation",
+            "value": "local-decision-making",
+            "reason": "Agents should make local decisions when the environment changes quickly.",
+            "text": "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+          },
+          {
+            "tag": "agent-type",
+            "value": "hybrid-agent-architecture",
+            "reason": "Complex behaviour combines learning, planning and reactive execution.",
+            "text": "[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution."
+          }
+        ],
+        "risks": [
+          {
+            "tag": "high",
+            "value": "communication-overload",
+            "reason": "Many agents with intensive communication can overload channels.",
+            "text": "[high] communication-overload - Many agents with intensive communication can overload channels."
+          },
+          {
+            "tag": "medium",
+            "value": "resource-deadlock",
+            "reason": "Shared resource conflicts can lead to deadlock or waiting cycles.",
+            "text": "[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles."
+          }
+        ],
+        "explanations": [
+          "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+          "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+          "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+          "End of report"
+        ],
+        "raw": {
+          "problem": [
+            "Name: warehouse_robots",
+            "Environment: dynamic",
+            "Agent count: many",
+            "Coordination requirement: distributed",
+            "Goals: common",
+            "Communication: intensive",
+            "Resource conflict: yes",
+            "Real-time requirement: yes",
+            "Fault tolerance: high",
+            "Learning needed: yes",
+            "Human control: partial",
+            "Planning needed: yes",
+            "Task distribution: high"
+          ],
+          "score_table": [
+            "Architecture scores:",
+            "centralized: 0",
+            "decentralized: 9",
+            "hierarchical: 4",
+            "hybrid: 0",
+            "Agent type scores:",
+            "reactive: 4",
+            "intelligent: 4",
+            "bdi: 0",
+            "hybrid: 6",
+            "adaptive: 5",
+            "Coordination scores:",
+            "cooperative: 3",
+            "contract-net: 4",
+            "auction: 4",
+            "blackboard: 3",
+            "direct-message: 0",
+            "negotiation: 0",
+            "Protocol scores:",
+            "fipa-acl: 3"
+          ],
+          "final_decision": [
+            "Recommended architecture: decentralized",
+            "Recommended agent type: hybrid",
+            "Recommended coordination: contract-net"
+          ],
+          "recommendations": [
+            "[architecture] decentralized - High fault tolerance is better supported by decentralization.",
+            "[architecture] decentralized - Dynamic distributed tasks require local decision making.",
+            "[architecture] hierarchical - Large task distribution can be organized through levels and groups.",
+            "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.",
+            "[agent-type] reactive - Dynamic real-time environments require fast reactions.",
+            "[agent-type] intelligent - Planning requires internal reasoning and goal analysis.",
+            "[agent-type] hybrid - The system needs both quick reactions and planning.",
+            "[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour.",
+            "[coordination] cooperative - Common goals require cooperative coordination.",
+            "[coordination] contract-net - Contract net protocol is suitable for task allocation.",
+            "[coordination] auction - Resource conflicts can be resolved by auction mechanisms.",
+            "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.",
+            "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.",
+            "[mitigation] agent-groups - Group agents into local clusters to reduce communication load.",
+            "[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources.",
+            "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.",
+            "[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution."
+          ],
+          "risks": [
+            "[high] communication-overload - Many agents with intensive communication can overload channels.",
+            "[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles."
+          ],
+          "explanations": [
+            "- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+            "- The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+            "- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+            "End of report"
+          ]
+        }
+      },
+      "message": "CLIPS не найден. Показан контрольный вывод из комплекта; реальный запуск не выполнялся.",
+      "scenario_source": ";;; Scenario 1. Robotic warehouse.\n\n(deffacts scenario_1_warehouse\n   (problem\n      (name warehouse_robots)\n      (environment dynamic)\n      (agent-count many)\n      (coordination distributed)\n      (goals common)\n      (communication intensive)\n      (resource-conflict yes)\n      (real-time yes)\n      (fault-tolerance high)\n      (learning-needed yes)\n      (human-control partial)\n      (planning-needed yes)\n      (task-distribution high)))\n",
+      "run_script": "(clear)\n(load \"mas_architect_expert.clp\")\n(load \"scenario_1_warehouse.clp\")\n(reset)\n(run)\n(print-report)\n",
+      "control_output": "MASArchitectExpert report\n------------------------------------------------------------\nINPUT PROBLEM\n------------------------------------------------------------\nName: warehouse_robots\nEnvironment: dynamic\nAgent count: many\nCoordination requirement: distributed\nGoals: common\nCommunication: intensive\nResource conflict: yes\nReal-time requirement: yes\nFault tolerance: high\nLearning needed: yes\nHuman control: partial\nPlanning needed: yes\nTask distribution: high\n------------------------------------------------------------\nSCORE TABLE\n------------------------------------------------------------\nArchitecture scores:\n  centralized: 0\n  decentralized: 9\n  hierarchical: 4\n  hybrid: 0\nAgent type scores:\n  reactive: 4\n  intelligent: 4\n  bdi: 0\n  hybrid: 6\n  adaptive: 5\nCoordination scores:\n  cooperative: 3\n  contract-net: 4\n  auction: 4\n  blackboard: 3\n  direct-message: 0\n  negotiation: 0\nProtocol scores:\n  fipa-acl: 3\n------------------------------------------------------------\nFINAL DECISION\n------------------------------------------------------------\nRecommended architecture: decentralized\nRecommended agent type: hybrid\nRecommended coordination: contract-net\n------------------------------------------------------------\nRECOMMENDATIONS\n------------------------------------------------------------\n[architecture] decentralized - High fault tolerance is better supported by decentralization.\n[architecture] decentralized - Dynamic distributed tasks require local decision making.\n[architecture] hierarchical - Large task distribution can be organized through levels and groups.\n[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.\n[agent-type] reactive - Dynamic real-time environments require fast reactions.\n[agent-type] intelligent - Planning requires internal reasoning and goal analysis.\n[agent-type] hybrid - The system needs both quick reactions and planning.\n[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour.\n[coordination] cooperative - Common goals require cooperative coordination.\n[coordination] contract-net - Contract net protocol is suitable for task allocation.\n[coordination] auction - Resource conflicts can be resolved by auction mechanisms.\n[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.\n[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.\n[mitigation] agent-groups - Group agents into local clusters to reduce communication load.\n[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources.\n[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.\n[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution.\n------------------------------------------------------------\nRISKS\n------------------------------------------------------------\n[high] communication-overload - Many agents with intensive communication can overload channels.\n[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles.\n------------------------------------------------------------\nEXPLANATIONS\n------------------------------------------------------------\n- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.\n- The final architecture, agent type and coordination method are selected by maximum accumulated score.\n- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.\n------------------------------------------------------------\nEnd of report\n",
+      "execution": null,
+      "files": {
+        "scenario": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\scenario_1_warehouse.clp",
+        "control": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\control_run_scenario_1_warehouse.txt",
+        "run_commands": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\run_scenario_1_warehouse.txt"
+      }
+    },
+    {
+      "ok": false,
+      "mode": "control-output",
+      "scenario": {
+        "id": 2,
+        "slug": "sensor_monitoring",
+        "title": "Мониторинг датчиков",
+        "subtitle": "Распределённое наблюдение, отказоустойчивость, поток сообщений от множества источников.",
+        "scenario_file": "scenario_2_sensor_monitoring.clp",
+        "run_file": "run_scenario_2_sensor_monitoring.txt",
+        "control_file": "control_run_scenario_2_sensor_monitoring.txt",
+        "accent": "cyan"
+      },
+      "stdout": "MASArchitectExpert report\n------------------------------------------------------------\nINPUT PROBLEM\n------------------------------------------------------------\nName: sensor_monitoring\nEnvironment: dynamic\nAgent count: many\nCoordination requirement: distributed\nGoals: common\nCommunication: intensive\nResource conflict: no\nReal-time requirement: yes\nFault tolerance: high\nLearning needed: useful\nHuman control: partial\nPlanning needed: no\nTask distribution: medium\n------------------------------------------------------------\nSCORE TABLE\n------------------------------------------------------------\nArchitecture scores:\n  centralized: 0\n  decentralized: 9\n  hierarchical: 0\n  hybrid: 0\nAgent type scores:\n  reactive: 4\n  intelligent: 0\n  bdi: 0\n  hybrid: 0\n  adaptive: 0\nCoordination scores:\n  cooperative: 3\n  contract-net: 0\n  auction: 0\n  blackboard: 3\n  direct-message: 0\n  negotiation: 0\nProtocol scores:\n  fipa-acl: 3\n------------------------------------------------------------\nFINAL DECISION\n------------------------------------------------------------\nRecommended architecture: decentralized\nRecommended agent type: reactive\nRecommended coordination: cooperative\n------------------------------------------------------------\nRECOMMENDATIONS\n------------------------------------------------------------\n[architecture] decentralized - High fault tolerance is better supported by decentralization.\n[architecture] decentralized - Dynamic distributed tasks require local decision making.\n[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.\n[agent-type] reactive - Dynamic real-time environments require fast reactions.\n[coordination] cooperative - Common goals require cooperative coordination.\n[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.\n[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.\n[mitigation] agent-groups - Group agents into local clusters to reduce communication load.\n[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.\n------------------------------------------------------------\nRISKS\n------------------------------------------------------------\n[high] communication-overload - Many agents with intensive communication can overload channels.\n------------------------------------------------------------\nEXPLANATIONS\n------------------------------------------------------------\n- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.\n- The final architecture, agent type and coordination method are selected by maximum accumulated score.\n- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.\n------------------------------------------------------------\nEnd of report\n",
+      "stderr": "",
+      "returncode": null,
+      "clips": {
+        "found": false,
+        "path": null,
+        "source": null,
+        "is_gui_like": false,
+        "candidates": [
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips64.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          }
+        ],
+        "checked": [
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips64.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips",
+          "C:\\Program Files\\CLIPS\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.4\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.40\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.31\\clips.exe",
+          "C:\\Program Files\\CLIPS\\CLIPSWin.exe",
+          "C:\\Program Files (x86)\\CLIPS\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.4\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.40\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.31\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS\\CLIPSWin.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSWin.exe"
+        ],
+        "message": "CLIPS не найден. Реальный запуск сценариев будет недоступен."
+      },
+      "log_file": null,
+      "comparison": {
+        "available": true,
+        "match": true,
+        "ratio": 1.0,
+        "message": "Вывод совпадает с контрольным после нормализации служебных строк и пробелов.",
+        "missing_lines": [],
+        "extra_lines": []
+      },
+      "summary": {
+        "architecture": "decentralized",
+        "agent_type": "reactive",
+        "coordination": "cooperative",
+        "recommendations": [
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "High fault tolerance is better supported by decentralization.",
+            "text": "[architecture] decentralized - High fault tolerance is better supported by decentralization."
+          },
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "Dynamic distributed tasks require local decision making.",
+            "text": "[architecture] decentralized - Dynamic distributed tasks require local decision making."
+          },
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "Many agents and high fault tolerance reduce dependency on one node.",
+            "text": "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node."
+          },
+          {
+            "tag": "agent-type",
+            "value": "reactive",
+            "reason": "Dynamic real-time environments require fast reactions.",
+            "text": "[agent-type] reactive - Dynamic real-time environments require fast reactions."
+          },
+          {
+            "tag": "coordination",
+            "value": "cooperative",
+            "reason": "Common goals require cooperative coordination.",
+            "text": "[coordination] cooperative - Common goals require cooperative coordination."
+          },
+          {
+            "tag": "coordination",
+            "value": "blackboard",
+            "reason": "Blackboard coordination can reduce direct pairwise communication.",
+            "text": "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication."
+          },
+          {
+            "tag": "communication-protocol",
+            "value": "fipa-acl",
+            "reason": "Required communication should use a standardized message protocol.",
+            "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+          },
+          {
+            "tag": "mitigation",
+            "value": "agent-groups",
+            "reason": "Group agents into local clusters to reduce communication load.",
+            "text": "[mitigation] agent-groups - Group agents into local clusters to reduce communication load."
+          },
+          {
+            "tag": "mitigation",
+            "value": "local-decision-making",
+            "reason": "Agents should make local decisions when the environment changes quickly.",
+            "text": "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+          }
+        ],
+        "risks": [
+          {
+            "tag": "high",
+            "value": "communication-overload",
+            "reason": "Many agents with intensive communication can overload channels.",
+            "text": "[high] communication-overload - Many agents with intensive communication can overload channels."
+          }
+        ],
+        "explanations": [
+          "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+          "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+          "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+          "End of report"
+        ],
+        "recommendation_count": 9,
+        "risk_count": 1,
+        "explanation_count": 4
+      },
+      "sections": {
+        "problem": {
+          "Name": "sensor_monitoring",
+          "Environment": "dynamic",
+          "Agent count": "many",
+          "Coordination requirement": "distributed",
+          "Goals": "common",
+          "Communication": "intensive",
+          "Resource conflict": "no",
+          "Real-time requirement": "yes",
+          "Fault tolerance": "high",
+          "Learning needed": "useful",
+          "Human control": "partial",
+          "Planning needed": "no",
+          "Task distribution": "medium"
+        },
+        "score_table": {
+          "architecture": {
+            "centralized": 0,
+            "decentralized": 9,
+            "hierarchical": 0,
+            "hybrid": 0
+          },
+          "agent_type": {
+            "reactive": 4,
+            "intelligent": 0,
+            "bdi": 0,
+            "hybrid": 0,
+            "adaptive": 0
+          },
+          "coordination": {
+            "cooperative": 3,
+            "contract-net": 0,
+            "auction": 0,
+            "blackboard": 3,
+            "direct-message": 0,
+            "negotiation": 0
+          },
+          "protocol": {
+            "fipa-acl": 3
+          }
+        },
+        "final_decision": {
+          "Recommended architecture": "decentralized",
+          "Recommended agent type": "reactive",
+          "Recommended coordination": "cooperative"
+        },
+        "recommendations": [
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "High fault tolerance is better supported by decentralization.",
+            "text": "[architecture] decentralized - High fault tolerance is better supported by decentralization."
+          },
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "Dynamic distributed tasks require local decision making.",
+            "text": "[architecture] decentralized - Dynamic distributed tasks require local decision making."
+          },
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "Many agents and high fault tolerance reduce dependency on one node.",
+            "text": "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node."
+          },
+          {
+            "tag": "agent-type",
+            "value": "reactive",
+            "reason": "Dynamic real-time environments require fast reactions.",
+            "text": "[agent-type] reactive - Dynamic real-time environments require fast reactions."
+          },
+          {
+            "tag": "coordination",
+            "value": "cooperative",
+            "reason": "Common goals require cooperative coordination.",
+            "text": "[coordination] cooperative - Common goals require cooperative coordination."
+          },
+          {
+            "tag": "coordination",
+            "value": "blackboard",
+            "reason": "Blackboard coordination can reduce direct pairwise communication.",
+            "text": "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication."
+          },
+          {
+            "tag": "communication-protocol",
+            "value": "fipa-acl",
+            "reason": "Required communication should use a standardized message protocol.",
+            "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+          },
+          {
+            "tag": "mitigation",
+            "value": "agent-groups",
+            "reason": "Group agents into local clusters to reduce communication load.",
+            "text": "[mitigation] agent-groups - Group agents into local clusters to reduce communication load."
+          },
+          {
+            "tag": "mitigation",
+            "value": "local-decision-making",
+            "reason": "Agents should make local decisions when the environment changes quickly.",
+            "text": "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+          }
+        ],
+        "risks": [
+          {
+            "tag": "high",
+            "value": "communication-overload",
+            "reason": "Many agents with intensive communication can overload channels.",
+            "text": "[high] communication-overload - Many agents with intensive communication can overload channels."
+          }
+        ],
+        "explanations": [
+          "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+          "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+          "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+          "End of report"
+        ],
+        "raw": {
+          "problem": [
+            "Name: sensor_monitoring",
+            "Environment: dynamic",
+            "Agent count: many",
+            "Coordination requirement: distributed",
+            "Goals: common",
+            "Communication: intensive",
+            "Resource conflict: no",
+            "Real-time requirement: yes",
+            "Fault tolerance: high",
+            "Learning needed: useful",
+            "Human control: partial",
+            "Planning needed: no",
+            "Task distribution: medium"
+          ],
+          "score_table": [
+            "Architecture scores:",
+            "centralized: 0",
+            "decentralized: 9",
+            "hierarchical: 0",
+            "hybrid: 0",
+            "Agent type scores:",
+            "reactive: 4",
+            "intelligent: 0",
+            "bdi: 0",
+            "hybrid: 0",
+            "adaptive: 0",
+            "Coordination scores:",
+            "cooperative: 3",
+            "contract-net: 0",
+            "auction: 0",
+            "blackboard: 3",
+            "direct-message: 0",
+            "negotiation: 0",
+            "Protocol scores:",
+            "fipa-acl: 3"
+          ],
+          "final_decision": [
+            "Recommended architecture: decentralized",
+            "Recommended agent type: reactive",
+            "Recommended coordination: cooperative"
+          ],
+          "recommendations": [
+            "[architecture] decentralized - High fault tolerance is better supported by decentralization.",
+            "[architecture] decentralized - Dynamic distributed tasks require local decision making.",
+            "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.",
+            "[agent-type] reactive - Dynamic real-time environments require fast reactions.",
+            "[coordination] cooperative - Common goals require cooperative coordination.",
+            "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.",
+            "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.",
+            "[mitigation] agent-groups - Group agents into local clusters to reduce communication load.",
+            "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+          ],
+          "risks": [
+            "[high] communication-overload - Many agents with intensive communication can overload channels."
+          ],
+          "explanations": [
+            "- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+            "- The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+            "- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+            "End of report"
+          ]
+        }
+      },
+      "message": "CLIPS не найден. Показан контрольный вывод из комплекта; реальный запуск не выполнялся.",
+      "scenario_source": ";;; Scenario 2. Distributed sensor monitoring.\n\n(deffacts scenario_2_sensor_monitoring\n   (problem\n      (name sensor_monitoring)\n      (environment dynamic)\n      (agent-count many)\n      (coordination distributed)\n      (goals common)\n      (communication intensive)\n      (resource-conflict no)\n      (real-time yes)\n      (fault-tolerance high)\n      (learning-needed useful)\n      (human-control partial)\n      (planning-needed no)\n      (task-distribution medium)))\n",
+      "run_script": "(clear)\n(load \"mas_architect_expert.clp\")\n(load \"scenario_2_sensor_monitoring.clp\")\n(reset)\n(run)\n(print-report)\n",
+      "control_output": "MASArchitectExpert report\n------------------------------------------------------------\nINPUT PROBLEM\n------------------------------------------------------------\nName: sensor_monitoring\nEnvironment: dynamic\nAgent count: many\nCoordination requirement: distributed\nGoals: common\nCommunication: intensive\nResource conflict: no\nReal-time requirement: yes\nFault tolerance: high\nLearning needed: useful\nHuman control: partial\nPlanning needed: no\nTask distribution: medium\n------------------------------------------------------------\nSCORE TABLE\n------------------------------------------------------------\nArchitecture scores:\n  centralized: 0\n  decentralized: 9\n  hierarchical: 0\n  hybrid: 0\nAgent type scores:\n  reactive: 4\n  intelligent: 0\n  bdi: 0\n  hybrid: 0\n  adaptive: 0\nCoordination scores:\n  cooperative: 3\n  contract-net: 0\n  auction: 0\n  blackboard: 3\n  direct-message: 0\n  negotiation: 0\nProtocol scores:\n  fipa-acl: 3\n------------------------------------------------------------\nFINAL DECISION\n------------------------------------------------------------\nRecommended architecture: decentralized\nRecommended agent type: reactive\nRecommended coordination: cooperative\n------------------------------------------------------------\nRECOMMENDATIONS\n------------------------------------------------------------\n[architecture] decentralized - High fault tolerance is better supported by decentralization.\n[architecture] decentralized - Dynamic distributed tasks require local decision making.\n[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.\n[agent-type] reactive - Dynamic real-time environments require fast reactions.\n[coordination] cooperative - Common goals require cooperative coordination.\n[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.\n[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.\n[mitigation] agent-groups - Group agents into local clusters to reduce communication load.\n[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.\n------------------------------------------------------------\nRISKS\n------------------------------------------------------------\n[high] communication-overload - Many agents with intensive communication can overload channels.\n------------------------------------------------------------\nEXPLANATIONS\n------------------------------------------------------------\n- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.\n- The final architecture, agent type and coordination method are selected by maximum accumulated score.\n- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.\n------------------------------------------------------------\nEnd of report\n",
+      "execution": null,
+      "files": {
+        "scenario": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\scenario_2_sensor_monitoring.clp",
+        "control": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\control_run_scenario_2_sensor_monitoring.txt",
+        "run_commands": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\run_scenario_2_sensor_monitoring.txt"
+      }
+    },
+    {
+      "ok": false,
+      "mode": "control-output",
+      "scenario": {
+        "id": 3,
+        "slug": "task_distribution",
+        "title": "Распределение задач",
+        "subtitle": "Командная работа программных агентов, планирование и выбор механизма координации.",
+        "scenario_file": "scenario_3_team_task_distribution.clp",
+        "run_file": "run_scenario_3_team_task_distribution.txt",
+        "control_file": "control_run_scenario_3_team_task_distribution.txt",
+        "accent": "violet"
+      },
+      "stdout": "MASArchitectExpert report\n------------------------------------------------------------\nINPUT PROBLEM\n------------------------------------------------------------\nName: team_task_distribution\nEnvironment: partly-dynamic\nAgent count: medium\nCoordination requirement: mixed\nGoals: common\nCommunication: required\nResource conflict: possible\nReal-time requirement: soft\nFault tolerance: medium\nLearning needed: no\nHuman control: partial\nPlanning needed: yes\nTask distribution: high\n------------------------------------------------------------\nSCORE TABLE\n------------------------------------------------------------\nArchitecture scores:\n  centralized: 0\n  decentralized: 0\n  hierarchical: 0\n  hybrid: 3\nAgent type scores:\n  reactive: 0\n  intelligent: 4\n  bdi: 0\n  hybrid: 0\n  adaptive: 0\nCoordination scores:\n  cooperative: 3\n  contract-net: 4\n  auction: 0\n  blackboard: 0\n  direct-message: 0\n  negotiation: 0\nProtocol scores:\n  fipa-acl: 3\n------------------------------------------------------------\nFINAL DECISION\n------------------------------------------------------------\nRecommended architecture: hybrid\nRecommended agent type: intelligent\nRecommended coordination: contract-net\n------------------------------------------------------------\nRECOMMENDATIONS\n------------------------------------------------------------\n[architecture] hybrid - Mixed coordination requires a combination of architectural approaches.\n[agent-type] intelligent - Planning requires internal reasoning and goal analysis.\n[coordination] cooperative - Common goals require cooperative coordination.\n[coordination] contract-net - Contract net protocol is suitable for task allocation.\n[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.\n------------------------------------------------------------\nRISKS\n------------------------------------------------------------\n------------------------------------------------------------\nEXPLANATIONS\n------------------------------------------------------------\n- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.\n- The final architecture, agent type and coordination method are selected by maximum accumulated score.\n- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.\n------------------------------------------------------------\nEnd of report\n",
+      "stderr": "",
+      "returncode": null,
+      "clips": {
+        "found": false,
+        "path": null,
+        "source": null,
+        "is_gui_like": false,
+        "candidates": [
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips64.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          }
+        ],
+        "checked": [
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips64.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips",
+          "C:\\Program Files\\CLIPS\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.4\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.40\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.31\\clips.exe",
+          "C:\\Program Files\\CLIPS\\CLIPSWin.exe",
+          "C:\\Program Files (x86)\\CLIPS\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.4\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.40\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.31\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS\\CLIPSWin.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSWin.exe"
+        ],
+        "message": "CLIPS не найден. Реальный запуск сценариев будет недоступен."
+      },
+      "log_file": null,
+      "comparison": {
+        "available": true,
+        "match": true,
+        "ratio": 1.0,
+        "message": "Вывод совпадает с контрольным после нормализации служебных строк и пробелов.",
+        "missing_lines": [],
+        "extra_lines": []
+      },
+      "summary": {
+        "architecture": "hybrid",
+        "agent_type": "intelligent",
+        "coordination": "contract-net",
+        "recommendations": [
+          {
+            "tag": "architecture",
+            "value": "hybrid",
+            "reason": "Mixed coordination requires a combination of architectural approaches.",
+            "text": "[architecture] hybrid - Mixed coordination requires a combination of architectural approaches."
+          },
+          {
+            "tag": "agent-type",
+            "value": "intelligent",
+            "reason": "Planning requires internal reasoning and goal analysis.",
+            "text": "[agent-type] intelligent - Planning requires internal reasoning and goal analysis."
+          },
+          {
+            "tag": "coordination",
+            "value": "cooperative",
+            "reason": "Common goals require cooperative coordination.",
+            "text": "[coordination] cooperative - Common goals require cooperative coordination."
+          },
+          {
+            "tag": "coordination",
+            "value": "contract-net",
+            "reason": "Contract net protocol is suitable for task allocation.",
+            "text": "[coordination] contract-net - Contract net protocol is suitable for task allocation."
+          },
+          {
+            "tag": "communication-protocol",
+            "value": "fipa-acl",
+            "reason": "Required communication should use a standardized message protocol.",
+            "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+          }
+        ],
+        "risks": [],
+        "explanations": [
+          "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+          "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+          "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+          "End of report"
+        ],
+        "recommendation_count": 5,
+        "risk_count": 0,
+        "explanation_count": 4
+      },
+      "sections": {
+        "problem": {
+          "Name": "team_task_distribution",
+          "Environment": "partly-dynamic",
+          "Agent count": "medium",
+          "Coordination requirement": "mixed",
+          "Goals": "common",
+          "Communication": "required",
+          "Resource conflict": "possible",
+          "Real-time requirement": "soft",
+          "Fault tolerance": "medium",
+          "Learning needed": "no",
+          "Human control": "partial",
+          "Planning needed": "yes",
+          "Task distribution": "high"
+        },
+        "score_table": {
+          "architecture": {
+            "centralized": 0,
+            "decentralized": 0,
+            "hierarchical": 0,
+            "hybrid": 3
+          },
+          "agent_type": {
+            "reactive": 0,
+            "intelligent": 4,
+            "bdi": 0,
+            "hybrid": 0,
+            "adaptive": 0
+          },
+          "coordination": {
+            "cooperative": 3,
+            "contract-net": 4,
+            "auction": 0,
+            "blackboard": 0,
+            "direct-message": 0,
+            "negotiation": 0
+          },
+          "protocol": {
+            "fipa-acl": 3
+          }
+        },
+        "final_decision": {
+          "Recommended architecture": "hybrid",
+          "Recommended agent type": "intelligent",
+          "Recommended coordination": "contract-net"
+        },
+        "recommendations": [
+          {
+            "tag": "architecture",
+            "value": "hybrid",
+            "reason": "Mixed coordination requires a combination of architectural approaches.",
+            "text": "[architecture] hybrid - Mixed coordination requires a combination of architectural approaches."
+          },
+          {
+            "tag": "agent-type",
+            "value": "intelligent",
+            "reason": "Planning requires internal reasoning and goal analysis.",
+            "text": "[agent-type] intelligent - Planning requires internal reasoning and goal analysis."
+          },
+          {
+            "tag": "coordination",
+            "value": "cooperative",
+            "reason": "Common goals require cooperative coordination.",
+            "text": "[coordination] cooperative - Common goals require cooperative coordination."
+          },
+          {
+            "tag": "coordination",
+            "value": "contract-net",
+            "reason": "Contract net protocol is suitable for task allocation.",
+            "text": "[coordination] contract-net - Contract net protocol is suitable for task allocation."
+          },
+          {
+            "tag": "communication-protocol",
+            "value": "fipa-acl",
+            "reason": "Required communication should use a standardized message protocol.",
+            "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+          }
+        ],
+        "risks": [],
+        "explanations": [
+          "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+          "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+          "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+          "End of report"
+        ],
+        "raw": {
+          "problem": [
+            "Name: team_task_distribution",
+            "Environment: partly-dynamic",
+            "Agent count: medium",
+            "Coordination requirement: mixed",
+            "Goals: common",
+            "Communication: required",
+            "Resource conflict: possible",
+            "Real-time requirement: soft",
+            "Fault tolerance: medium",
+            "Learning needed: no",
+            "Human control: partial",
+            "Planning needed: yes",
+            "Task distribution: high"
+          ],
+          "score_table": [
+            "Architecture scores:",
+            "centralized: 0",
+            "decentralized: 0",
+            "hierarchical: 0",
+            "hybrid: 3",
+            "Agent type scores:",
+            "reactive: 0",
+            "intelligent: 4",
+            "bdi: 0",
+            "hybrid: 0",
+            "adaptive: 0",
+            "Coordination scores:",
+            "cooperative: 3",
+            "contract-net: 4",
+            "auction: 0",
+            "blackboard: 0",
+            "direct-message: 0",
+            "negotiation: 0",
+            "Protocol scores:",
+            "fipa-acl: 3"
+          ],
+          "final_decision": [
+            "Recommended architecture: hybrid",
+            "Recommended agent type: intelligent",
+            "Recommended coordination: contract-net"
+          ],
+          "recommendations": [
+            "[architecture] hybrid - Mixed coordination requires a combination of architectural approaches.",
+            "[agent-type] intelligent - Planning requires internal reasoning and goal analysis.",
+            "[coordination] cooperative - Common goals require cooperative coordination.",
+            "[coordination] contract-net - Contract net protocol is suitable for task allocation.",
+            "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+          ],
+          "risks": [],
+          "explanations": [
+            "- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+            "- The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+            "- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+            "End of report"
+          ]
+        }
+      },
+      "message": "CLIPS не найден. Показан контрольный вывод из комплекта; реальный запуск не выполнялся.",
+      "scenario_source": ";;; Scenario 3. Software-agent team task distribution.\n\n(deffacts scenario_3_team_task_distribution\n   (problem\n      (name team_task_distribution)\n      (environment partly-dynamic)\n      (agent-count medium)\n      (coordination mixed)\n      (goals common)\n      (communication required)\n      (resource-conflict possible)\n      (real-time soft)\n      (fault-tolerance medium)\n      (learning-needed no)\n      (human-control partial)\n      (planning-needed yes)\n      (task-distribution high)))\n",
+      "run_script": "(clear)\n(load \"mas_architect_expert.clp\")\n(load \"scenario_3_team_task_distribution.clp\")\n(reset)\n(run)\n(print-report)\n",
+      "control_output": "MASArchitectExpert report\n------------------------------------------------------------\nINPUT PROBLEM\n------------------------------------------------------------\nName: team_task_distribution\nEnvironment: partly-dynamic\nAgent count: medium\nCoordination requirement: mixed\nGoals: common\nCommunication: required\nResource conflict: possible\nReal-time requirement: soft\nFault tolerance: medium\nLearning needed: no\nHuman control: partial\nPlanning needed: yes\nTask distribution: high\n------------------------------------------------------------\nSCORE TABLE\n------------------------------------------------------------\nArchitecture scores:\n  centralized: 0\n  decentralized: 0\n  hierarchical: 0\n  hybrid: 3\nAgent type scores:\n  reactive: 0\n  intelligent: 4\n  bdi: 0\n  hybrid: 0\n  adaptive: 0\nCoordination scores:\n  cooperative: 3\n  contract-net: 4\n  auction: 0\n  blackboard: 0\n  direct-message: 0\n  negotiation: 0\nProtocol scores:\n  fipa-acl: 3\n------------------------------------------------------------\nFINAL DECISION\n------------------------------------------------------------\nRecommended architecture: hybrid\nRecommended agent type: intelligent\nRecommended coordination: contract-net\n------------------------------------------------------------\nRECOMMENDATIONS\n------------------------------------------------------------\n[architecture] hybrid - Mixed coordination requires a combination of architectural approaches.\n[agent-type] intelligent - Planning requires internal reasoning and goal analysis.\n[coordination] cooperative - Common goals require cooperative coordination.\n[coordination] contract-net - Contract net protocol is suitable for task allocation.\n[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.\n------------------------------------------------------------\nRISKS\n------------------------------------------------------------\n------------------------------------------------------------\nEXPLANATIONS\n------------------------------------------------------------\n- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.\n- The final architecture, agent type and coordination method are selected by maximum accumulated score.\n- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.\n------------------------------------------------------------\nEnd of report\n",
+      "execution": null,
+      "files": {
+        "scenario": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\scenario_3_team_task_distribution.clp",
+        "control": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\control_run_scenario_3_team_task_distribution.txt",
+        "run_commands": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\run_scenario_3_team_task_distribution.txt"
+      }
+    },
+    {
+      "ok": false,
+      "mode": "control-output",
+      "scenario": {
+        "id": 4,
+        "slug": "trading_platform",
+        "title": "Торговая площадка",
+        "subtitle": "Агенты с индивидуальными целями, переговоры, конкуренция и протоколы обмена.",
+        "scenario_file": "scenario_4_trading_platform.clp",
+        "run_file": "run_scenario_4_trading_platform.txt",
+        "control_file": "control_run_scenario_4_trading_platform.txt",
+        "accent": "amber"
+      },
+      "stdout": "MASArchitectExpert report\n------------------------------------------------------------\nINPUT PROBLEM\n------------------------------------------------------------\nName: trading_platform\nEnvironment: dynamic\nAgent count: many\nCoordination requirement: distributed\nGoals: individual\nCommunication: required\nResource conflict: yes\nReal-time requirement: soft\nFault tolerance: medium\nLearning needed: yes\nHuman control: none\nPlanning needed: yes\nTask distribution: medium\n------------------------------------------------------------\nSCORE TABLE\n------------------------------------------------------------\nArchitecture scores:\n  centralized: 0\n  decentralized: 3\n  hierarchical: 0\n  hybrid: 0\nAgent type scores:\n  reactive: 0\n  intelligent: 4\n  bdi: 4\n  hybrid: 2\n  adaptive: 5\nCoordination scores:\n  cooperative: 0\n  contract-net: 0\n  auction: 6\n  blackboard: 0\n  direct-message: 0\n  negotiation: 4\nProtocol scores:\n  fipa-acl: 3\n------------------------------------------------------------\nFINAL DECISION\n------------------------------------------------------------\nRecommended architecture: decentralized\nRecommended agent type: adaptive\nRecommended coordination: auction\n------------------------------------------------------------\nRECOMMENDATIONS\n------------------------------------------------------------\n[architecture] decentralized - Dynamic distributed tasks require local decision making.\n[agent-type] intelligent - Planning requires internal reasoning and goal analysis.\n[agent-type] bdi - Individual goals and planning match the BDI model.\n[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour.\n[coordination] auction - Resource conflicts can be resolved by auction mechanisms.\n[coordination] negotiation - Agents with individual goals need negotiation when resources conflict.\n[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.\n[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources.\n[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.\n[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution.\n------------------------------------------------------------\nRISKS\n------------------------------------------------------------\n[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles.\n[high] conflict-behaviour - Individual goals and resource conflicts increase behavioural conflicts.\n------------------------------------------------------------\nEXPLANATIONS\n------------------------------------------------------------\n- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.\n- The final architecture, agent type and coordination method are selected by maximum accumulated score.\n- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.\n------------------------------------------------------------\nEnd of report\n",
+      "stderr": "",
+      "returncode": null,
+      "clips": {
+        "found": false,
+        "path": null,
+        "source": null,
+        "is_gui_like": false,
+        "candidates": [
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips64.exe",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips",
+            "source": "project-tools",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Program Files (x86)\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\clips.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": false,
+            "reason": "нет файла"
+          },
+          {
+            "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSWin.exe",
+            "source": "typical-windows-location",
+            "exists": false,
+            "is_gui_like": true,
+            "reason": "нет файла"
+          }
+        ],
+        "checked": [
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips64.exe",
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips",
+          "C:\\Program Files\\CLIPS\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.4\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.40\\clips.exe",
+          "C:\\Program Files\\CLIPS 6.31\\clips.exe",
+          "C:\\Program Files\\CLIPS\\CLIPSWin.exe",
+          "C:\\Program Files (x86)\\CLIPS\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.4\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.40\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS 6.31\\clips.exe",
+          "C:\\Program Files (x86)\\CLIPS\\CLIPSWin.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\clips.exe",
+          "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSWin.exe"
+        ],
+        "message": "CLIPS не найден. Реальный запуск сценариев будет недоступен."
+      },
+      "log_file": null,
+      "comparison": {
+        "available": true,
+        "match": true,
+        "ratio": 1.0,
+        "message": "Вывод совпадает с контрольным после нормализации служебных строк и пробелов.",
+        "missing_lines": [],
+        "extra_lines": []
+      },
+      "summary": {
+        "architecture": "decentralized",
+        "agent_type": "adaptive",
+        "coordination": "auction",
+        "recommendations": [
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "Dynamic distributed tasks require local decision making.",
+            "text": "[architecture] decentralized - Dynamic distributed tasks require local decision making."
+          },
+          {
+            "tag": "agent-type",
+            "value": "intelligent",
+            "reason": "Planning requires internal reasoning and goal analysis.",
+            "text": "[agent-type] intelligent - Planning requires internal reasoning and goal analysis."
+          },
+          {
+            "tag": "agent-type",
+            "value": "bdi",
+            "reason": "Individual goals and planning match the BDI model.",
+            "text": "[agent-type] bdi - Individual goals and planning match the BDI model."
+          },
+          {
+            "tag": "agent-type",
+            "value": "adaptive",
+            "reason": "Learning requirement indicates adaptive agent behaviour.",
+            "text": "[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour."
+          },
+          {
+            "tag": "coordination",
+            "value": "auction",
+            "reason": "Resource conflicts can be resolved by auction mechanisms.",
+            "text": "[coordination] auction - Resource conflicts can be resolved by auction mechanisms."
+          },
+          {
+            "tag": "coordination",
+            "value": "negotiation",
+            "reason": "Agents with individual goals need negotiation when resources conflict.",
+            "text": "[coordination] negotiation - Agents with individual goals need negotiation when resources conflict."
+          },
+          {
+            "tag": "communication-protocol",
+            "value": "fipa-acl",
+            "reason": "Required communication should use a standardized message protocol.",
+            "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+          },
+          {
+            "tag": "mitigation",
+            "value": "negotiation-protocol",
+            "reason": "Use negotiation rules and priorities for shared resources.",
+            "text": "[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources."
+          },
+          {
+            "tag": "mitigation",
+            "value": "local-decision-making",
+            "reason": "Agents should make local decisions when the environment changes quickly.",
+            "text": "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+          },
+          {
+            "tag": "agent-type",
+            "value": "hybrid-agent-architecture",
+            "reason": "Complex behaviour combines learning, planning and reactive execution.",
+            "text": "[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution."
+          }
+        ],
+        "risks": [
+          {
+            "tag": "medium",
+            "value": "resource-deadlock",
+            "reason": "Shared resource conflicts can lead to deadlock or waiting cycles.",
+            "text": "[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles."
+          },
+          {
+            "tag": "high",
+            "value": "conflict-behaviour",
+            "reason": "Individual goals and resource conflicts increase behavioural conflicts.",
+            "text": "[high] conflict-behaviour - Individual goals and resource conflicts increase behavioural conflicts."
+          }
+        ],
+        "explanations": [
+          "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+          "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+          "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+          "End of report"
+        ],
+        "recommendation_count": 10,
+        "risk_count": 2,
+        "explanation_count": 4
+      },
+      "sections": {
+        "problem": {
+          "Name": "trading_platform",
+          "Environment": "dynamic",
+          "Agent count": "many",
+          "Coordination requirement": "distributed",
+          "Goals": "individual",
+          "Communication": "required",
+          "Resource conflict": "yes",
+          "Real-time requirement": "soft",
+          "Fault tolerance": "medium",
+          "Learning needed": "yes",
+          "Human control": "none",
+          "Planning needed": "yes",
+          "Task distribution": "medium"
+        },
+        "score_table": {
+          "architecture": {
+            "centralized": 0,
+            "decentralized": 3,
+            "hierarchical": 0,
+            "hybrid": 0
+          },
+          "agent_type": {
+            "reactive": 0,
+            "intelligent": 4,
+            "bdi": 4,
+            "hybrid": 2,
+            "adaptive": 5
+          },
+          "coordination": {
+            "cooperative": 0,
+            "contract-net": 0,
+            "auction": 6,
+            "blackboard": 0,
+            "direct-message": 0,
+            "negotiation": 4
+          },
+          "protocol": {
+            "fipa-acl": 3
+          }
+        },
+        "final_decision": {
+          "Recommended architecture": "decentralized",
+          "Recommended agent type": "adaptive",
+          "Recommended coordination": "auction"
+        },
+        "recommendations": [
+          {
+            "tag": "architecture",
+            "value": "decentralized",
+            "reason": "Dynamic distributed tasks require local decision making.",
+            "text": "[architecture] decentralized - Dynamic distributed tasks require local decision making."
+          },
+          {
+            "tag": "agent-type",
+            "value": "intelligent",
+            "reason": "Planning requires internal reasoning and goal analysis.",
+            "text": "[agent-type] intelligent - Planning requires internal reasoning and goal analysis."
+          },
+          {
+            "tag": "agent-type",
+            "value": "bdi",
+            "reason": "Individual goals and planning match the BDI model.",
+            "text": "[agent-type] bdi - Individual goals and planning match the BDI model."
+          },
+          {
+            "tag": "agent-type",
+            "value": "adaptive",
+            "reason": "Learning requirement indicates adaptive agent behaviour.",
+            "text": "[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour."
+          },
+          {
+            "tag": "coordination",
+            "value": "auction",
+            "reason": "Resource conflicts can be resolved by auction mechanisms.",
+            "text": "[coordination] auction - Resource conflicts can be resolved by auction mechanisms."
+          },
+          {
+            "tag": "coordination",
+            "value": "negotiation",
+            "reason": "Agents with individual goals need negotiation when resources conflict.",
+            "text": "[coordination] negotiation - Agents with individual goals need negotiation when resources conflict."
+          },
+          {
+            "tag": "communication-protocol",
+            "value": "fipa-acl",
+            "reason": "Required communication should use a standardized message protocol.",
+            "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+          },
+          {
+            "tag": "mitigation",
+            "value": "negotiation-protocol",
+            "reason": "Use negotiation rules and priorities for shared resources.",
+            "text": "[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources."
+          },
+          {
+            "tag": "mitigation",
+            "value": "local-decision-making",
+            "reason": "Agents should make local decisions when the environment changes quickly.",
+            "text": "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+          },
+          {
+            "tag": "agent-type",
+            "value": "hybrid-agent-architecture",
+            "reason": "Complex behaviour combines learning, planning and reactive execution.",
+            "text": "[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution."
+          }
+        ],
+        "risks": [
+          {
+            "tag": "medium",
+            "value": "resource-deadlock",
+            "reason": "Shared resource conflicts can lead to deadlock or waiting cycles.",
+            "text": "[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles."
+          },
+          {
+            "tag": "high",
+            "value": "conflict-behaviour",
+            "reason": "Individual goals and resource conflicts increase behavioural conflicts.",
+            "text": "[high] conflict-behaviour - Individual goals and resource conflicts increase behavioural conflicts."
+          }
+        ],
+        "explanations": [
+          "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+          "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+          "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+          "End of report"
+        ],
+        "raw": {
+          "problem": [
+            "Name: trading_platform",
+            "Environment: dynamic",
+            "Agent count: many",
+            "Coordination requirement: distributed",
+            "Goals: individual",
+            "Communication: required",
+            "Resource conflict: yes",
+            "Real-time requirement: soft",
+            "Fault tolerance: medium",
+            "Learning needed: yes",
+            "Human control: none",
+            "Planning needed: yes",
+            "Task distribution: medium"
+          ],
+          "score_table": [
+            "Architecture scores:",
+            "centralized: 0",
+            "decentralized: 3",
+            "hierarchical: 0",
+            "hybrid: 0",
+            "Agent type scores:",
+            "reactive: 0",
+            "intelligent: 4",
+            "bdi: 4",
+            "hybrid: 2",
+            "adaptive: 5",
+            "Coordination scores:",
+            "cooperative: 0",
+            "contract-net: 0",
+            "auction: 6",
+            "blackboard: 0",
+            "direct-message: 0",
+            "negotiation: 4",
+            "Protocol scores:",
+            "fipa-acl: 3"
+          ],
+          "final_decision": [
+            "Recommended architecture: decentralized",
+            "Recommended agent type: adaptive",
+            "Recommended coordination: auction"
+          ],
+          "recommendations": [
+            "[architecture] decentralized - Dynamic distributed tasks require local decision making.",
+            "[agent-type] intelligent - Planning requires internal reasoning and goal analysis.",
+            "[agent-type] bdi - Individual goals and planning match the BDI model.",
+            "[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour.",
+            "[coordination] auction - Resource conflicts can be resolved by auction mechanisms.",
+            "[coordination] negotiation - Agents with individual goals need negotiation when resources conflict.",
+            "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.",
+            "[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources.",
+            "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.",
+            "[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution."
+          ],
+          "risks": [
+            "[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles.",
+            "[high] conflict-behaviour - Individual goals and resource conflicts increase behavioural conflicts."
+          ],
+          "explanations": [
+            "- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+            "- The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+            "- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+            "End of report"
+          ]
+        }
+      },
+      "message": "CLIPS не найден. Показан контрольный вывод из комплекта; реальный запуск не выполнялся.",
+      "scenario_source": ";;; Scenario 4. Multi-agent trading platform.\n\n(deffacts scenario_4_trading_platform\n   (problem\n      (name trading_platform)\n      (environment dynamic)\n      (agent-count many)\n      (coordination distributed)\n      (goals individual)\n      (communication required)\n      (resource-conflict yes)\n      (real-time soft)\n      (fault-tolerance medium)\n      (learning-needed yes)\n      (human-control none)\n      (planning-needed yes)\n      (task-distribution medium)))\n",
+      "run_script": "(clear)\n(load \"mas_architect_expert.clp\")\n(load \"scenario_4_trading_platform.clp\")\n(reset)\n(run)\n(print-report)\n",
+      "control_output": "MASArchitectExpert report\n------------------------------------------------------------\nINPUT PROBLEM\n------------------------------------------------------------\nName: trading_platform\nEnvironment: dynamic\nAgent count: many\nCoordination requirement: distributed\nGoals: individual\nCommunication: required\nResource conflict: yes\nReal-time requirement: soft\nFault tolerance: medium\nLearning needed: yes\nHuman control: none\nPlanning needed: yes\nTask distribution: medium\n------------------------------------------------------------\nSCORE TABLE\n------------------------------------------------------------\nArchitecture scores:\n  centralized: 0\n  decentralized: 3\n  hierarchical: 0\n  hybrid: 0\nAgent type scores:\n  reactive: 0\n  intelligent: 4\n  bdi: 4\n  hybrid: 2\n  adaptive: 5\nCoordination scores:\n  cooperative: 0\n  contract-net: 0\n  auction: 6\n  blackboard: 0\n  direct-message: 0\n  negotiation: 4\nProtocol scores:\n  fipa-acl: 3\n------------------------------------------------------------\nFINAL DECISION\n------------------------------------------------------------\nRecommended architecture: decentralized\nRecommended agent type: adaptive\nRecommended coordination: auction\n------------------------------------------------------------\nRECOMMENDATIONS\n------------------------------------------------------------\n[architecture] decentralized - Dynamic distributed tasks require local decision making.\n[agent-type] intelligent - Planning requires internal reasoning and goal analysis.\n[agent-type] bdi - Individual goals and planning match the BDI model.\n[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour.\n[coordination] auction - Resource conflicts can be resolved by auction mechanisms.\n[coordination] negotiation - Agents with individual goals need negotiation when resources conflict.\n[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.\n[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources.\n[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.\n[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution.\n------------------------------------------------------------\nRISKS\n------------------------------------------------------------\n[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles.\n[high] conflict-behaviour - Individual goals and resource conflicts increase behavioural conflicts.\n------------------------------------------------------------\nEXPLANATIONS\n------------------------------------------------------------\n- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.\n- The final architecture, agent type and coordination method are selected by maximum accumulated score.\n- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.\n------------------------------------------------------------\nEnd of report\n",
+      "execution": null,
+      "files": {
+        "scenario": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\scenario_4_trading_platform.clp",
+        "control": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\control_run_scenario_4_trading_platform.txt",
+        "run_commands": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\run_scenario_4_trading_platform.txt"
+      }
+    }
+  ],
+  "aggregate": {
+    "total": 4,
+    "real_runs": 0,
+    "control_outputs": 4,
+    "errors": 0,
+    "matches": 4,
+    "average_match_ratio": 1.0,
+    "elapsed_ms": 299.81,
+    "ok": true,
+    "message": "Выполнено сценариев: 4. Реальных запусков CLIPS: 0. Совпадений с эталоном: 4/4."
+  },
+  "files": {
+    "json": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\results\\iz1_runs\\run_all_20260610_174402.json",
+    "csv": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\results\\iz1_runs\\run_all_20260610_174402.csv",
+    "markdown": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\results\\iz1_runs\\run_all_20260610_174402.md"
+  }
+}

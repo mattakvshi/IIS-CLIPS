@@ -1,0 +1,79 @@
+MASArchitectExpert report
+------------------------------------------------------------
+INPUT PROBLEM
+------------------------------------------------------------
+Name: warehouse_robots
+Environment: dynamic
+Agent count: many
+Coordination requirement: distributed
+Goals: common
+Communication: intensive
+Resource conflict: yes
+Real-time requirement: yes
+Fault tolerance: high
+Learning needed: yes
+Human control: partial
+Planning needed: yes
+Task distribution: high
+------------------------------------------------------------
+SCORE TABLE
+------------------------------------------------------------
+Architecture scores:
+  centralized: 0
+  decentralized: 9
+  hierarchical: 4
+  hybrid: 0
+Agent type scores:
+  reactive: 4
+  intelligent: 4
+  bdi: 0
+  hybrid: 6
+  adaptive: 5
+Coordination scores:
+  cooperative: 3
+  contract-net: 4
+  auction: 4
+  blackboard: 3
+  direct-message: 0
+  negotiation: 0
+Protocol scores:
+  fipa-acl: 3
+------------------------------------------------------------
+FINAL DECISION
+------------------------------------------------------------
+Recommended architecture: decentralized
+Recommended agent type: hybrid
+Recommended coordination: contract-net
+------------------------------------------------------------
+RECOMMENDATIONS
+------------------------------------------------------------
+[architecture] decentralized - High fault tolerance is better supported by decentralization.
+[architecture] decentralized - Dynamic distributed tasks require local decision making.
+[architecture] hierarchical - Large task distribution can be organized through levels and groups.
+[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.
+[agent-type] reactive - Dynamic real-time environments require fast reactions.
+[agent-type] intelligent - Planning requires internal reasoning and goal analysis.
+[agent-type] hybrid - The system needs both quick reactions and planning.
+[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour.
+[coordination] cooperative - Common goals require cooperative coordination.
+[coordination] contract-net - Contract net protocol is suitable for task allocation.
+[coordination] auction - Resource conflicts can be resolved by auction mechanisms.
+[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.
+[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.
+[mitigation] agent-groups - Group agents into local clusters to reduce communication load.
+[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources.
+[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.
+[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution.
+------------------------------------------------------------
+RISKS
+------------------------------------------------------------
+[high] communication-overload - Many agents with intensive communication can overload channels.
+[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles.
+------------------------------------------------------------
+EXPLANATIONS
+------------------------------------------------------------
+- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.
+- The final architecture, agent type and coordination method are selected by maximum accumulated score.
+- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.
+------------------------------------------------------------
+End of report

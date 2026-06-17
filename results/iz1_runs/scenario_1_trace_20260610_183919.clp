@@ -1,0 +1,15 @@
+;; Auto-generated batch file for MASArchitectExpert web environment.
+;; Scenario: 1 / warehouse
+(clear)
+(load "mas_architect_expert.clp")
+(load "scenario_1_warehouse.clp")
+(reset)
+(watch rules)
+(watch activations)
+(watch facts)
+(run)
+(unwatch rules)
+(unwatch activations)
+(unwatch facts)
+(print-report)
+(exit)

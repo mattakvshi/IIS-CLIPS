@@ -1,0 +1,6 @@
+(clear)
+(load "mas_architect_expert.clp")
+(load "scenario_2_sensor_monitoring.clp")
+(reset)
+(run)
+(print-report)

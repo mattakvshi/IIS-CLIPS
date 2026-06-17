@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ИИС · Web-среда ИЗ1/ИЗ2</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-head">
+        <div class="brand-badge">ИИС</div>
+        <div>
+          <div class="brand-title">MAS Lab</div>
+          <div class="brand-subtitle">ИЗ1 · ИЗ2 · Сдача</div>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Основные вкладки">
+        <button class="nav-btn active" data-main-view="iz1-run">Среда запуска ИЗ1</button>
+        <button class="nav-btn" data-main-view="iz1-report">Отчёт по ИЗ1</button>
+        <button class="nav-btn" data-main-view="iz2-run">Среда запуска ИЗ2</button>
+        <button class="nav-btn" data-main-view="iz2-report">Отчёт по ИЗ2</button>
+      </nav>
+
+      <div class="side-card">
+        <div class="side-card-title">Быстрый статус</div>
+        <div class="status-list">
+          <div class="status-item"><span>Python</span><b id="sidePython">—</b></div>
+          <div class="status-item"><span>CLIPS</span><b id="sideClips">—</b></div>
+          <div class="status-item"><span>ИЗ1</span><b id="sideIz1">—</b></div>
+          <div class="status-item"><span>ИЗ2</span><b id="sideIz2">—</b></div>
+        </div>
+        <button class="ghost-btn full" id="refreshStatusBtn">Обновить статус</button>
+      </div>
+
+      <div class="side-card compact">
+        <div class="side-card-title">Сервис</div>
+        <button class="ghost-btn full" id="systemDiagBtn">Диагностика запуска</button>
+        <button class="ghost-btn full" id="launchLogBtn">Последний лог</button>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn" id="sidebarToggleBtn" title="Скрыть/показать меню">☰</button>
+          <div>
+            <div class="eyebrow">Интеллектуальные информационные системы и технологии</div>
+            <h1>Единая web-среда ИЗ1/ИЗ2</h1>
+          </div>
+        </div>
+        <div class="topbar-right">
+          <div class="chip-row">
+            <div class="chip"><span>Python</span><b id="headerPython">—</b></div>
+            <div class="chip"><span>CLIPS</span><b id="headerClips">—</b></div>
+            <div class="chip"><span>Режим</span><b>локальный</b></div>
+          </div>
+          <div class="top-actions">
+            <button class="ghost-btn" data-open-folder="root">Папка проекта</button>
+            <button class="ghost-btn" data-open-report="iz1">DOCX ИЗ1</button>
+            <button class="ghost-btn" data-open-report="iz2">DOCX ИЗ2</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="view active" id="view-iz1-run">
+        <div class="page-hero">
+          <div>
+            <h2>Среда запуска ИЗ1</h2>
+            <p>Запуск сценариев экспертной системы CLIPS, просмотр контрольных материалов и истории запусков.</p>
+          </div>
+          <div class="page-actions">
+            <label class="toggle-chip"><input type="checkbox" id="traceMode"> <span>Трассировка CLIPS</span></label>
+            <button class="primary-btn" id="runAllBtn">Запустить все сценарии</button>
+            <button class="ghost-btn" id="clipsDiagBtn">Диагностика CLIPS</button>
+            <button class="ghost-btn" data-open-folder="iz1">Папка ИЗ1</button>
+          </div>
+        </div>
+
+        <div class="subtabs">
+          <button class="subtab active" data-subtab-group="iz1-run" data-subtab="overview">Обзор</button>
+          <button class="subtab" data-subtab-group="iz1-run" data-subtab="scenarios">Сценарии</button>
+          <button class="subtab" data-subtab-group="iz1-run" data-subtab="materials">Материалы</button>
+          <button class="subtab" data-subtab-group="iz1-run" data-subtab="diagrams">Схемы</button>
+          <button class="subtab" data-subtab-group="iz1-run" data-subtab="history">История</button>
+        </div>
+
+        <div class="subview active" data-subview-group="iz1-run" data-subview="overview">
+          <div class="stat-grid four">
+            <div class="stat-card"><span>Сценариев</span><b id="overviewScenarioCount">—</b></div>
+            <div class="stat-card"><span>CLIPS</span><b id="overviewClipsState">—</b></div>
+            <div class="stat-card"><span>Файлы ИЗ1</span><b id="overviewIz1State">—</b></div>
+            <div class="stat-card"><span>Последний пакетный запуск</span><b id="overviewRunAllState">—</b></div>
+          </div>
+          <div class="grid-2">
+            <div class="card">
+              <div class="card-head"><h3>Краткая схема проверки</h3></div>
+              <ol class="clean-list">
+                <li>Выбирается сценарий предметной области.</li>
+                <li>Загружаются базовые правила и факты сценария.</li>
+                <li>CLIPS выполняет правила и формирует рекомендации.</li>
+                <li>Результат сравнивается с контрольным эталоном.</li>
+              </ol>
+            </div>
+            <div class="card">
+              <div class="card-head"><h3>Краткая диагностика CLIPS</h3><button class="mini-btn" id="overviewClipsProbeBtn">Проверить</button></div>
+              <div id="clipsDiagnosticPanel" class="soft-panel">Нажмите «Проверить», чтобы убедиться, что найден корректный исполняемый файл CLIPS.</div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-head"><h3>Итог последнего пакетного запуска</h3></div>
+            <div id="runAllSummary" class="soft-panel">После запуска всех сценариев здесь появится общая сводка.</div>
+          </div>
+        </div>
+
+        <div class="subview" data-subview-group="iz1-run" data-subview="scenarios">
+          <div class="scenario-layout">
+            <div class="card scenario-list-card">
+              <div class="card-head"><h3>Сценарии</h3><span class="badge" id="scenarioCount">—</span></div>
+              <div id="scenarioList" class="scenario-list"></div>
+            </div>
+            <div class="card result-card">
+              <div class="card-head"><h3 id="resultTitle">Результат запуска</h3><span class="badge" id="resultMode">ожидание</span></div>
+              <div class="summary-grid" id="resultSummaryGrid">
+                <div><span>Архитектура</span><b id="summaryArchitecture">—</b></div>
+                <div><span>Тип агентов</span><b id="summaryAgentType">—</b></div>
+                <div><span>Координация</span><b id="summaryCoordination">—</b></div>
+                <div><span>Сравнение</span><b id="summaryCompare">—</b></div>
+              </div>
+              <div class="subtabs compact-tabs">
+                <button class="subtab active" data-subtab-group="iz1-result" data-subtab="log">Лог</button>
+                <button class="subtab" data-subtab-group="iz1-result" data-subtab="decision">Вывод</button>
+                <button class="subtab" data-subtab-group="iz1-result" data-subtab="comparison">Сравнение</button>
+                <button class="subtab" data-subtab-group="iz1-result" data-subtab="files">Файлы</button>
+              </div>
+              <div class="subview active" data-subview-group="iz1-result" data-subview="log"><pre id="runOutput" class="viewer code-view">Выберите сценарий и запустите систему.</pre></div>
+              <div class="subview" data-subview-group="iz1-result" data-subview="decision"><div id="structuredOutput" class="viewer rich-view">После запуска здесь появятся рекомендации и пояснения.</div></div>
+              <div class="subview" data-subview-group="iz1-result" data-subview="comparison"><div id="comparisonOutput" class="viewer rich-view">После запуска здесь появится сравнение с эталоном.</div></div>
+              <div class="subview" data-subview-group="iz1-result" data-subview="files"><div id="artifactsOutput" class="viewer rich-view">После запуска здесь появятся пути к артефактам и содержимое batch-файла.</div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subview" data-subview-group="iz1-run" data-subview="materials">
+          <div class="card wide-card">
+            <div class="card-head">
+              <h3>Материалы ИЗ1</h3>
+              <div class="subtabs compact-tabs no-wrap">
+                <button class="subtab active" data-subtab-group="iz1-materials" data-subtab="rules">Каталог правил</button>
+                <button class="subtab" data-subtab-group="iz1-materials" data-subtab="field">Поле знаний</button>
+                <button class="subtab" data-subtab-group="iz1-materials" data-subtab="readme">README</button>
+              </div>
+            </div>
+            <div class="subview active" data-subview-group="iz1-materials" data-subview="rules"><div id="knowledgeRules" class="viewer rich-view">Загрузка…</div></div>
+            <div class="subview" data-subview-group="iz1-materials" data-subview="field"><div id="knowledgeField" class="viewer rich-view">Загрузка…</div></div>
+            <div class="subview" data-subview-group="iz1-materials" data-subview="readme"><div id="knowledgeReadme" class="viewer rich-view">Загрузка…</div></div>
+          </div>
+        </div>
+
+        <div class="subview" data-subview-group="iz1-run" data-subview="diagrams">
+          <div class="grid-2">
+            <div class="card diagram-card">
+              <div class="card-head"><h3>UML-схема</h3><button class="mini-btn" data-open-image="/api/asset/iz1/uml_mas_expert.png" data-title="UML-схема ИЗ1">Открыть крупно</button></div>
+              <img class="diagram-preview" src="/api/asset/iz1/uml_mas_expert.png" alt="UML ИЗ1">
+            </div>
+            <div class="card diagram-card">
+              <div class="card-head"><h3>Схема механизма вывода</h3><button class="mini-btn" data-open-image="/api/asset/iz1/inference_scheme.png" data-title="Схема механизма вывода">Открыть крупно</button></div>
+              <img class="diagram-preview" src="/api/asset/iz1/inference_scheme.png" alt="Схема вывода ИЗ1">
+            </div>
+          </div>
+        </div>
+
+        <div class="subview" data-subview-group="iz1-run" data-subview="history">
+          <div class="scenario-layout">
+            <div class="card scenario-list-card">
+              <div class="card-head"><h3>Журнал запусков</h3><button class="mini-btn" id="refreshLogsBtn">Обновить</button></div>
+              <div id="runHistoryList" class="log-list">Загрузка…</div>
+            </div>
+            <div class="card result-card">
+              <div class="card-head"><h3 id="historyTitle">Просмотр лога</h3></div>
+              <pre id="historyViewer" class="viewer code-view">Выберите файл из списка слева.</pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="view-iz1-report">
+        <div class="page-hero">
+          <div>
+            <h2>Отчёт по ИЗ1</h2>
+            <p>Основной исходник отчёта — DOCX. Ниже показывается актуальное содержимое, преобразованное для просмотра в браузере.</p>
+          </div>
+          <div class="page-actions">
+            <button class="primary-btn" data-refresh-report="iz1">Обновить</button>
+            <button class="ghost-btn" data-open-report="iz1">Открыть DOCX</button>
+            <button class="ghost-btn" data-open-folder="iz1">Папка ИЗ1</button>
+          </div>
+        </div>
+        <div class="subtabs">
+          <button class="subtab active" data-subtab-group="iz1-report" data-subtab="viewer">Просмотр</button>
+          <button class="subtab" data-subtab-group="iz1-report" data-subtab="info">Сведения</button>
+        </div>
+        <div class="subview active" data-subview-group="iz1-report" data-subview="viewer"><div id="reportIz1Html" class="card report-view">Загрузка отчёта…</div></div>
+        <div class="subview" data-subview-group="iz1-report" data-subview="info"><div id="reportIz1Meta" class="card rich-view">Информация о файле появится после загрузки.</div></div>
+      </section>
+
+      <section class="view" id="view-iz2-run">
+        <div class="page-hero">
+          <div>
+            <h2>Среда запуска ИЗ2</h2>
+            <p>Просмотр семантической сети, фреймовой модели и схем предметной области многоагентных систем.</p>
+          </div>
+          <div class="page-actions">
+            <button class="ghost-btn" data-open-folder="iz2">Папка ИЗ2</button>
+          </div>
+        </div>
+        <div class="subtabs">
+          <button class="subtab active" data-subtab-group="iz2-run" data-subtab="semantic">Семантическая сеть</button>
+          <button class="subtab" data-subtab-group="iz2-run" data-subtab="diagrams">Обзор схем</button>
+          <button class="subtab" data-subtab-group="iz2-run" data-subtab="frames">Фреймы</button>
+        </div>
+        <div class="subview active" data-subview-group="iz2-run" data-subview="semantic">
+          <div class="card wide-card">
+            <div class="card-head"><h3>Структура семантической сети</h3><button class="mini-btn" data-open-image="/api/asset/iz2/semantic_network_mas.png" data-title="Семантическая сеть ИЗ2">Открыть схему</button></div>
+            <div id="iz2SemanticPanel" class="viewer rich-view">Загрузка…</div>
+          </div>
+        </div>
+        <div class="subview" data-subview-group="iz2-run" data-subview="frames">
+          <div class="card wide-card">
+            <div class="card-head"><h3>Фреймовая модель</h3><button class="mini-btn" data-open-image="/api/asset/iz2/frames_model_mas.png" data-title="Фреймовая модель ИЗ2">Открыть схему</button></div>
+            <div id="iz2FramesPanel" class="viewer rich-view">Загрузка…</div>
+          </div>
+        </div>
+        <div class="subview" data-subview-group="iz2-run" data-subview="diagrams">
+          <div class="grid-3">
+            <div class="card diagram-card">
+              <div class="card-head"><h3>Семантическая сеть</h3><button class="mini-btn" data-open-image="/api/asset/iz2/semantic_network_mas.png" data-title="Семантическая сеть">Открыть крупно</button></div>
+              <img class="diagram-preview" src="/api/asset/iz2/semantic_network_mas.png" alt="Семантическая сеть">
+            </div>
+            <div class="card diagram-card">
+              <div class="card-head"><h3>Фреймовая модель</h3><button class="mini-btn" data-open-image="/api/asset/iz2/frames_model_mas.png" data-title="Фреймовая модель">Открыть крупно</button></div>
+              <img class="diagram-preview" src="/api/asset/iz2/frames_model_mas.png" alt="Фреймовая модель">
+            </div>
+            <div class="card diagram-card">
+              <div class="card-head"><h3>Contract Net</h3><button class="mini-btn" data-open-image="/api/asset/iz2/contract_net_scenario.png" data-title="Сценарий Contract Net">Открыть крупно</button></div>
+              <img class="diagram-preview" src="/api/asset/iz2/contract_net_scenario.png" alt="Contract Net">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="view-iz2-report">
+        <div class="page-hero">
+          <div>
+            <h2>Отчёт по ИЗ2</h2>
+            <p>Ниже выводится текущая версия DOCX-отчёта по ИЗ2 в браузерном представлении.</p>
+          </div>
+          <div class="page-actions">
+            <button class="primary-btn" data-refresh-report="iz2">Обновить</button>
+            <button class="ghost-btn" data-open-report="iz2">Открыть DOCX</button>
+            <button class="ghost-btn" data-open-folder="iz2">Папка ИЗ2</button>
+          </div>
+        </div>
+        <div class="subtabs">
+          <button class="subtab active" data-subtab-group="iz2-report" data-subtab="viewer">Просмотр</button>
+          <button class="subtab" data-subtab-group="iz2-report" data-subtab="info">Сведения</button>
+        </div>
+        <div class="subview active" data-subview-group="iz2-report" data-subview="viewer"><div id="reportIz2Html" class="card report-view">Загрузка отчёта…</div></div>
+        <div class="subview" data-subview-group="iz2-report" data-subview="info"><div id="reportIz2Meta" class="card rich-view">Информация о файле появится после загрузки.</div></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="modalTitle">Просмотр</h3>
+        <button class="icon-btn" data-close-modal>✕</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>

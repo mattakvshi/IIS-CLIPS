@@ -1,0 +1,8 @@
+[12.06.2026 23:13:30,83] Simple CMD launcher started 
+Folder: D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ 
+[12.06.2026 23:13:30,83] Searching Python 
+Python command: py -3 
+Python 3.12.10
+[12.06.2026 23:13:31,00] venv OK 
+[12.06.2026 23:13:36,33] requirements OK 
+[12.06.2026 23:13:36,35] starting server 

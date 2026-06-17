@@ -1,0 +1,165 @@
+MASArchitectExpert web run log
+========================================================================
+Scenario: 3 / Распределение задач
+Mode: clips-trace-run
+OK: True
+Return code: 0
+Elapsed ms: 8.9
+Command: ['D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe', '-f2', '_web_scenario_3_batch.clp']
+CWD: D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\02_ИЗ1_Экспертная_система
+Batch file: D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\results\iz1_runs\scenario_3_trace_20260610_183804.clp
+Comparison: Совпадение строк с контрольным выводом: 100.0%.
+
+SUMMARY
+------------------------------------------------------------------------
+{
+  "architecture": "hybrid",
+  "agent_type": "intelligent",
+  "coordination": "contract-net",
+  "recommendations": [
+    {
+      "tag": "architecture",
+      "value": "hybrid",
+      "reason": "Mixed coordination requires a combination of architectural approaches.",
+      "text": "[architecture] hybrid - Mixed coordination requires a combination of architectural approaches."
+    },
+    {
+      "tag": "coordination",
+      "value": "cooperative",
+      "reason": "Common goals require cooperative coordination.",
+      "text": "[coordination] cooperative - Common goals require cooperative coordination."
+    },
+    {
+      "tag": "agent-type",
+      "value": "intelligent",
+      "reason": "Planning requires internal reasoning and goal analysis.",
+      "text": "[agent-type] intelligent - Planning requires internal reasoning and goal analysis."
+    },
+    {
+      "tag": "coordination",
+      "value": "contract-net",
+      "reason": "Contract net protocol is suitable for task allocation.",
+      "text": "[coordination] contract-net - Contract net protocol is suitable for task allocation."
+    },
+    {
+      "tag": "communication-protocol",
+      "value": "fipa-acl",
+      "reason": "Required communication should use a standardized message protocol.",
+      "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+    }
+  ],
+  "risks": [],
+  "explanations": [
+    "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+    "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+    "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+    "End of report"
+  ],
+  "recommendation_count": 5,
+  "risk_count": 0,
+  "explanation_count": 4
+}
+
+STDOUT
+------------------------------------------------------------------------
+%%%%%%:!!!!!!!!!!!**********************************
+$
+FIRE    1 R06_mixed_coordination_hybrid: f-1,*
+==> f-2     (score (category architecture) (value hybrid) (amount 3) (source R06))
+==> f-3     (recommendation (type architecture) (value hybrid) (reason "Mixed coordination requires a combination of architectural approaches."))
+==> f-4     (fired (name R06))
+FIRE    2 R15_common_goals_cooperative: f-1,*
+==> f-5     (score (category coordination) (value cooperative) (amount 3) (source R15))
+==> f-6     (recommendation (type coordination) (value cooperative) (reason "Common goals require cooperative coordination."))
+==> f-7     (fired (name R15))
+FIRE    3 R10_planning_intelligent: f-1,*
+==> f-8     (score (category agent-type) (value intelligent) (amount 4) (source R10))
+==> f-9     (recommendation (type agent-type) (value intelligent) (reason "Planning requires internal reasoning and goal analysis."))
+==> f-10    (fired (name R10))
+FIRE    4 R16_high_task_distribution_contract_net: f-1,*
+==> f-11    (score (category coordination) (value contract-net) (amount 4) (source R16))
+==> f-12    (recommendation (type coordination) (value contract-net) (reason "Contract net protocol is suitable for task allocation."))
+==> f-13    (fired (name R16))
+FIRE    5 R21_required_or_intensive_fipa_acl: f-1,*
+==> f-14    (score (category protocol) (value fipa-acl) (amount 3) (source R21))
+==> f-15    (recommendation (type communication-protocol) (value fipa-acl) (reason "Required communication should use a standardized message protocol."))
+==> f-16    (fired (name R21))
+FIRE    6 R32_general_explanation: f-1,*
+==> f-17    (explanation (text "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores."))
+==> f-18    (fired (name R32))
+FIRE    7 R33_score_explanation: f-1,*
+==> f-19    (explanation (text "The final architecture, agent type and coordination method are selected by maximum accumulated score."))
+==> f-20    (fired (name R33))
+FIRE    8 R34_risk_explanation: f-1,*
+==> f-21    (explanation (text "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations."))
+==> f-22    (fired (name R34))
+
+MASArchitectExpert report
+------------------------------------------------------------
+INPUT PROBLEM
+------------------------------------------------------------
+Name: team_task_distribution
+Environment: partly-dynamic
+Agent count: medium
+Coordination requirement: mixed
+Goals: common
+Communication: required
+Resource conflict: possible
+Real-time requirement: soft
+Fault tolerance: medium
+Learning needed: no
+Human control: partial
+Planning needed: yes
+Task distribution: high
+------------------------------------------------------------
+SCORE TABLE
+------------------------------------------------------------
+Architecture scores:
+  centralized: 0
+  decentralized: 0
+  hierarchical: 0
+  hybrid: 3
+Agent type scores:
+  reactive: 0
+  intelligent: 4
+  bdi: 0
+  hybrid: 0
+  adaptive: 0
+Coordination scores:
+  cooperative: 3
+  contract-net: 4
+  auction: 0
+  blackboard: 0
+  direct-message: 0
+  negotiation: 0
+Protocol scores:
+  fipa-acl: 3
+------------------------------------------------------------
+FINAL DECISION
+------------------------------------------------------------
+Recommended architecture: hybrid
+Recommended agent type: intelligent
+Recommended coordination: contract-net
+------------------------------------------------------------
+RECOMMENDATIONS
+------------------------------------------------------------
+[architecture] hybrid - Mixed coordination requires a combination of architectural approaches.
+[coordination] cooperative - Common goals require cooperative coordination.
+[agent-type] intelligent - Planning requires internal reasoning and goal analysis.
+[coordination] contract-net - Contract net protocol is suitable for task allocation.
+[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.
+------------------------------------------------------------
+RISKS
+------------------------------------------------------------
+------------------------------------------------------------
+EXPLANATIONS
+------------------------------------------------------------
+- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.
+- The final architecture, agent type and coordination method are selected by maximum accumulated score.
+- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.
+------------------------------------------------------------
+End of report
+
+
+STDERR
+------------------------------------------------------------------------

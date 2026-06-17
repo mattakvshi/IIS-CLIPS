@@ -1,0 +1,72 @@
+MASArchitectExpert report
+------------------------------------------------------------
+INPUT PROBLEM
+------------------------------------------------------------
+Name: trading_platform
+Environment: dynamic
+Agent count: many
+Coordination requirement: distributed
+Goals: individual
+Communication: required
+Resource conflict: yes
+Real-time requirement: soft
+Fault tolerance: medium
+Learning needed: yes
+Human control: none
+Planning needed: yes
+Task distribution: medium
+------------------------------------------------------------
+SCORE TABLE
+------------------------------------------------------------
+Architecture scores:
+  centralized: 0
+  decentralized: 3
+  hierarchical: 0
+  hybrid: 0
+Agent type scores:
+  reactive: 0
+  intelligent: 4
+  bdi: 4
+  hybrid: 2
+  adaptive: 5
+Coordination scores:
+  cooperative: 0
+  contract-net: 0
+  auction: 6
+  blackboard: 0
+  direct-message: 0
+  negotiation: 4
+Protocol scores:
+  fipa-acl: 3
+------------------------------------------------------------
+FINAL DECISION
+------------------------------------------------------------
+Recommended architecture: decentralized
+Recommended agent type: adaptive
+Recommended coordination: auction
+------------------------------------------------------------
+RECOMMENDATIONS
+------------------------------------------------------------
+[architecture] decentralized - Dynamic distributed tasks require local decision making.
+[agent-type] intelligent - Planning requires internal reasoning and goal analysis.
+[agent-type] bdi - Individual goals and planning match the BDI model.
+[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour.
+[coordination] auction - Resource conflicts can be resolved by auction mechanisms.
+[coordination] negotiation - Agents with individual goals need negotiation when resources conflict.
+[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.
+[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources.
+[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.
+[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution.
+------------------------------------------------------------
+RISKS
+------------------------------------------------------------
+[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles.
+[high] conflict-behaviour - Individual goals and resource conflicts increase behavioural conflicts.
+------------------------------------------------------------
+EXPLANATIONS
+------------------------------------------------------------
+- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.
+- The final architecture, agent type and coordination method are selected by maximum accumulated score.
+- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.
+------------------------------------------------------------
+End of report

@@ -1,0 +1,590 @@
+{
+  "ok": true,
+  "mode": "clips-run",
+  "scenario": {
+    "id": 2,
+    "slug": "sensor_monitoring",
+    "title": "Мониторинг датчиков",
+    "subtitle": "Распределённое наблюдение, отказоустойчивость, поток сообщений от множества источников.",
+    "scenario_file": "scenario_2_sensor_monitoring.clp",
+    "run_file": "run_scenario_2_sensor_monitoring.txt",
+    "control_file": "control_run_scenario_2_sensor_monitoring.txt",
+    "accent": "cyan"
+  },
+  "stdout": "%%%%%%:!!!!!!!!!!!**********************************\n$\n\nMASArchitectExpert report\n------------------------------------------------------------\nINPUT PROBLEM\n------------------------------------------------------------\nName: sensor_monitoring\nEnvironment: dynamic\nAgent count: many\nCoordination requirement: distributed\nGoals: common\nCommunication: intensive\nResource conflict: no\nReal-time requirement: yes\nFault tolerance: high\nLearning needed: useful\nHuman control: partial\nPlanning needed: no\nTask distribution: medium\n------------------------------------------------------------\nSCORE TABLE\n------------------------------------------------------------\nArchitecture scores:\n  centralized: 0\n  decentralized: 9\n  hierarchical: 0\n  hybrid: 0\nAgent type scores:\n  reactive: 4\n  intelligent: 0\n  bdi: 0\n  hybrid: 0\n  adaptive: 0\nCoordination scores:\n  cooperative: 3\n  contract-net: 0\n  auction: 0\n  blackboard: 3\n  direct-message: 0\n  negotiation: 0\nProtocol scores:\n  fipa-acl: 3\n------------------------------------------------------------\nFINAL DECISION\n------------------------------------------------------------\nRecommended architecture: decentralized\nRecommended agent type: reactive\nRecommended coordination: cooperative\n------------------------------------------------------------\nRECOMMENDATIONS\n------------------------------------------------------------\n[architecture] decentralized - High fault tolerance is better supported by decentralization.\n[architecture] decentralized - Dynamic distributed tasks require local decision making.\n[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.\n[agent-type] reactive - Dynamic real-time environments require fast reactions.\n[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.\n[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.\n[mitigation] agent-groups - Group agents into local clusters to reduce communication load.\n[coordination] cooperative - Common goals require cooperative coordination.\n[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.\n------------------------------------------------------------\nRISKS\n------------------------------------------------------------\n[high] communication-overload - Many agents with intensive communication can overload channels.\n------------------------------------------------------------\nEXPLANATIONS\n------------------------------------------------------------\n- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.\n- The final architecture, agent type and coordination method are selected by maximum accumulated score.\n- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.\n------------------------------------------------------------\nEnd of report\n",
+  "stderr": "",
+  "returncode": 0,
+  "clips": {
+    "found": true,
+    "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+    "source": "project-tools",
+    "is_gui_like": false,
+    "candidates": [
+      {
+        "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+        "source": "project-tools",
+        "exists": true,
+        "is_gui_like": false,
+        "reason": "найден"
+      },
+      {
+        "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips.exe",
+        "source": "project-tools",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips64.exe",
+        "source": "project-tools",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips",
+        "source": "project-tools",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files\\CLIPS\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files\\CLIPS\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files\\CLIPS 6.4\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files\\CLIPS 6.4\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files\\CLIPS 6.40\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files\\CLIPS 6.40\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files\\CLIPS 6.31\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files\\CLIPS 6.31\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files\\CLIPS\\CLIPSWin.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": true,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files (x86)\\CLIPS\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files (x86)\\CLIPS\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files (x86)\\CLIPS 6.4\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files (x86)\\CLIPS 6.4\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files (x86)\\CLIPS 6.40\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files (x86)\\CLIPS 6.40\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files (x86)\\CLIPS 6.31\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files (x86)\\CLIPS 6.31\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Program Files (x86)\\CLIPS\\CLIPSWin.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": true,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\CLIPSDOS.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\clips.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": false,
+        "reason": "нет файла"
+      },
+      {
+        "path": "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSWin.exe",
+        "source": "typical-windows-location",
+        "exists": false,
+        "is_gui_like": true,
+        "reason": "нет файла"
+      }
+    ],
+    "checked": [
+      "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+      "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips.exe",
+      "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips64.exe",
+      "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\clips",
+      "C:\\Program Files\\CLIPS\\CLIPSDOS.exe",
+      "C:\\Program Files\\CLIPS\\clips.exe",
+      "C:\\Program Files\\CLIPS 6.4\\CLIPSDOS.exe",
+      "C:\\Program Files\\CLIPS 6.4\\clips.exe",
+      "C:\\Program Files\\CLIPS 6.40\\CLIPSDOS.exe",
+      "C:\\Program Files\\CLIPS 6.40\\clips.exe",
+      "C:\\Program Files\\CLIPS 6.31\\CLIPSDOS.exe",
+      "C:\\Program Files\\CLIPS 6.31\\clips.exe",
+      "C:\\Program Files\\CLIPS\\CLIPSWin.exe",
+      "C:\\Program Files (x86)\\CLIPS\\CLIPSDOS.exe",
+      "C:\\Program Files (x86)\\CLIPS\\clips.exe",
+      "C:\\Program Files (x86)\\CLIPS 6.4\\CLIPSDOS.exe",
+      "C:\\Program Files (x86)\\CLIPS 6.4\\clips.exe",
+      "C:\\Program Files (x86)\\CLIPS 6.40\\CLIPSDOS.exe",
+      "C:\\Program Files (x86)\\CLIPS 6.40\\clips.exe",
+      "C:\\Program Files (x86)\\CLIPS 6.31\\CLIPSDOS.exe",
+      "C:\\Program Files (x86)\\CLIPS 6.31\\clips.exe",
+      "C:\\Program Files (x86)\\CLIPS\\CLIPSWin.exe",
+      "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSDOS.exe",
+      "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\clips.exe",
+      "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\CLIPSDOS.exe",
+      "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.4\\clips.exe",
+      "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\CLIPSDOS.exe",
+      "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.40\\clips.exe",
+      "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\CLIPSDOS.exe",
+      "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS 6.31\\clips.exe",
+      "C:\\Users\\mattakvshi\\AppData\\Local\\CLIPS\\CLIPSWin.exe"
+    ],
+    "message": "CLIPS найден."
+  },
+  "log_file": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\results\\iz1_runs\\scenario_2_run_20260610_185901.log",
+  "comparison": {
+    "available": true,
+    "match": true,
+    "ratio": 1.0,
+    "message": "Совпадение строк с контрольным выводом: 100.0%.",
+    "missing_lines": [],
+    "extra_lines": [
+      "%%%%%%:!!!!!!!!!!!**********************************",
+      "$"
+    ]
+  },
+  "summary": {
+    "architecture": "decentralized",
+    "agent_type": "reactive",
+    "coordination": "cooperative",
+    "recommendations": [
+      {
+        "tag": "architecture",
+        "value": "decentralized",
+        "reason": "High fault tolerance is better supported by decentralization.",
+        "text": "[architecture] decentralized - High fault tolerance is better supported by decentralization."
+      },
+      {
+        "tag": "architecture",
+        "value": "decentralized",
+        "reason": "Dynamic distributed tasks require local decision making.",
+        "text": "[architecture] decentralized - Dynamic distributed tasks require local decision making."
+      },
+      {
+        "tag": "mitigation",
+        "value": "local-decision-making",
+        "reason": "Agents should make local decisions when the environment changes quickly.",
+        "text": "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+      },
+      {
+        "tag": "agent-type",
+        "value": "reactive",
+        "reason": "Dynamic real-time environments require fast reactions.",
+        "text": "[agent-type] reactive - Dynamic real-time environments require fast reactions."
+      },
+      {
+        "tag": "architecture",
+        "value": "decentralized",
+        "reason": "Many agents and high fault tolerance reduce dependency on one node.",
+        "text": "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node."
+      },
+      {
+        "tag": "coordination",
+        "value": "blackboard",
+        "reason": "Blackboard coordination can reduce direct pairwise communication.",
+        "text": "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication."
+      },
+      {
+        "tag": "mitigation",
+        "value": "agent-groups",
+        "reason": "Group agents into local clusters to reduce communication load.",
+        "text": "[mitigation] agent-groups - Group agents into local clusters to reduce communication load."
+      },
+      {
+        "tag": "coordination",
+        "value": "cooperative",
+        "reason": "Common goals require cooperative coordination.",
+        "text": "[coordination] cooperative - Common goals require cooperative coordination."
+      },
+      {
+        "tag": "communication-protocol",
+        "value": "fipa-acl",
+        "reason": "Required communication should use a standardized message protocol.",
+        "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+      }
+    ],
+    "risks": [
+      {
+        "tag": "high",
+        "value": "communication-overload",
+        "reason": "Many agents with intensive communication can overload channels.",
+        "text": "[high] communication-overload - Many agents with intensive communication can overload channels."
+      }
+    ],
+    "explanations": [
+      "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+      "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+      "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+      "End of report"
+    ],
+    "recommendation_count": 9,
+    "risk_count": 1,
+    "explanation_count": 4
+  },
+  "sections": {
+    "problem": {
+      "Name": "sensor_monitoring",
+      "Environment": "dynamic",
+      "Agent count": "many",
+      "Coordination requirement": "distributed",
+      "Goals": "common",
+      "Communication": "intensive",
+      "Resource conflict": "no",
+      "Real-time requirement": "yes",
+      "Fault tolerance": "high",
+      "Learning needed": "useful",
+      "Human control": "partial",
+      "Planning needed": "no",
+      "Task distribution": "medium"
+    },
+    "score_table": {
+      "architecture": {
+        "centralized": 0,
+        "decentralized": 9,
+        "hierarchical": 0,
+        "hybrid": 0
+      },
+      "agent_type": {
+        "reactive": 4,
+        "intelligent": 0,
+        "bdi": 0,
+        "hybrid": 0,
+        "adaptive": 0
+      },
+      "coordination": {
+        "cooperative": 3,
+        "contract-net": 0,
+        "auction": 0,
+        "blackboard": 3,
+        "direct-message": 0,
+        "negotiation": 0
+      },
+      "protocol": {
+        "fipa-acl": 3
+      }
+    },
+    "final_decision": {
+      "Recommended architecture": "decentralized",
+      "Recommended agent type": "reactive",
+      "Recommended coordination": "cooperative"
+    },
+    "recommendations": [
+      {
+        "tag": "architecture",
+        "value": "decentralized",
+        "reason": "High fault tolerance is better supported by decentralization.",
+        "text": "[architecture] decentralized - High fault tolerance is better supported by decentralization."
+      },
+      {
+        "tag": "architecture",
+        "value": "decentralized",
+        "reason": "Dynamic distributed tasks require local decision making.",
+        "text": "[architecture] decentralized - Dynamic distributed tasks require local decision making."
+      },
+      {
+        "tag": "mitigation",
+        "value": "local-decision-making",
+        "reason": "Agents should make local decisions when the environment changes quickly.",
+        "text": "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+      },
+      {
+        "tag": "agent-type",
+        "value": "reactive",
+        "reason": "Dynamic real-time environments require fast reactions.",
+        "text": "[agent-type] reactive - Dynamic real-time environments require fast reactions."
+      },
+      {
+        "tag": "architecture",
+        "value": "decentralized",
+        "reason": "Many agents and high fault tolerance reduce dependency on one node.",
+        "text": "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node."
+      },
+      {
+        "tag": "coordination",
+        "value": "blackboard",
+        "reason": "Blackboard coordination can reduce direct pairwise communication.",
+        "text": "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication."
+      },
+      {
+        "tag": "mitigation",
+        "value": "agent-groups",
+        "reason": "Group agents into local clusters to reduce communication load.",
+        "text": "[mitigation] agent-groups - Group agents into local clusters to reduce communication load."
+      },
+      {
+        "tag": "coordination",
+        "value": "cooperative",
+        "reason": "Common goals require cooperative coordination.",
+        "text": "[coordination] cooperative - Common goals require cooperative coordination."
+      },
+      {
+        "tag": "communication-protocol",
+        "value": "fipa-acl",
+        "reason": "Required communication should use a standardized message protocol.",
+        "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+      }
+    ],
+    "risks": [
+      {
+        "tag": "high",
+        "value": "communication-overload",
+        "reason": "Many agents with intensive communication can overload channels.",
+        "text": "[high] communication-overload - Many agents with intensive communication can overload channels."
+      }
+    ],
+    "explanations": [
+      "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+      "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+      "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+      "End of report"
+    ],
+    "raw": {
+      "problem": [
+        "Name: sensor_monitoring",
+        "Environment: dynamic",
+        "Agent count: many",
+        "Coordination requirement: distributed",
+        "Goals: common",
+        "Communication: intensive",
+        "Resource conflict: no",
+        "Real-time requirement: yes",
+        "Fault tolerance: high",
+        "Learning needed: useful",
+        "Human control: partial",
+        "Planning needed: no",
+        "Task distribution: medium"
+      ],
+      "score_table": [
+        "Architecture scores:",
+        "centralized: 0",
+        "decentralized: 9",
+        "hierarchical: 0",
+        "hybrid: 0",
+        "Agent type scores:",
+        "reactive: 4",
+        "intelligent: 0",
+        "bdi: 0",
+        "hybrid: 0",
+        "adaptive: 0",
+        "Coordination scores:",
+        "cooperative: 3",
+        "contract-net: 0",
+        "auction: 0",
+        "blackboard: 3",
+        "direct-message: 0",
+        "negotiation: 0",
+        "Protocol scores:",
+        "fipa-acl: 3"
+      ],
+      "final_decision": [
+        "Recommended architecture: decentralized",
+        "Recommended agent type: reactive",
+        "Recommended coordination: cooperative"
+      ],
+      "recommendations": [
+        "[architecture] decentralized - High fault tolerance is better supported by decentralization.",
+        "[architecture] decentralized - Dynamic distributed tasks require local decision making.",
+        "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.",
+        "[agent-type] reactive - Dynamic real-time environments require fast reactions.",
+        "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.",
+        "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.",
+        "[mitigation] agent-groups - Group agents into local clusters to reduce communication load.",
+        "[coordination] cooperative - Common goals require cooperative coordination.",
+        "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+      ],
+      "risks": [
+        "[high] communication-overload - Many agents with intensive communication can overload channels."
+      ],
+      "explanations": [
+        "- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+        "- The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+        "- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+        "End of report"
+      ]
+    }
+  },
+  "message": "Сценарий выполнен через CLIPS. Стратегия запуска: f2-local-cwd.",
+  "scenario_source": ";;; Scenario 2. Distributed sensor monitoring.\n\n(deffacts scenario_2_sensor_monitoring\n   (problem\n      (name sensor_monitoring)\n      (environment dynamic)\n      (agent-count many)\n      (coordination distributed)\n      (goals common)\n      (communication intensive)\n      (resource-conflict no)\n      (real-time yes)\n      (fault-tolerance high)\n      (learning-needed useful)\n      (human-control partial)\n      (planning-needed no)\n      (task-distribution medium)))\n",
+  "run_script": ";; Auto-generated batch file for MASArchitectExpert web environment.\n;; Scenario: 2 / sensor_monitoring\n(clear)\n(load \"mas_architect_expert.clp\")\n(load \"scenario_2_sensor_monitoring.clp\")\n(reset)\n(run)\n(print-report)\n(exit)\n",
+  "control_output": "MASArchitectExpert report\n------------------------------------------------------------\nINPUT PROBLEM\n------------------------------------------------------------\nName: sensor_monitoring\nEnvironment: dynamic\nAgent count: many\nCoordination requirement: distributed\nGoals: common\nCommunication: intensive\nResource conflict: no\nReal-time requirement: yes\nFault tolerance: high\nLearning needed: useful\nHuman control: partial\nPlanning needed: no\nTask distribution: medium\n------------------------------------------------------------\nSCORE TABLE\n------------------------------------------------------------\nArchitecture scores:\n  centralized: 0\n  decentralized: 9\n  hierarchical: 0\n  hybrid: 0\nAgent type scores:\n  reactive: 4\n  intelligent: 0\n  bdi: 0\n  hybrid: 0\n  adaptive: 0\nCoordination scores:\n  cooperative: 3\n  contract-net: 0\n  auction: 0\n  blackboard: 3\n  direct-message: 0\n  negotiation: 0\nProtocol scores:\n  fipa-acl: 3\n------------------------------------------------------------\nFINAL DECISION\n------------------------------------------------------------\nRecommended architecture: decentralized\nRecommended agent type: reactive\nRecommended coordination: cooperative\n------------------------------------------------------------\nRECOMMENDATIONS\n------------------------------------------------------------\n[architecture] decentralized - High fault tolerance is better supported by decentralization.\n[architecture] decentralized - Dynamic distributed tasks require local decision making.\n[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.\n[agent-type] reactive - Dynamic real-time environments require fast reactions.\n[coordination] cooperative - Common goals require cooperative coordination.\n[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.\n[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.\n[mitigation] agent-groups - Group agents into local clusters to reduce communication load.\n[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.\n------------------------------------------------------------\nRISKS\n------------------------------------------------------------\n[high] communication-overload - Many agents with intensive communication can overload channels.\n------------------------------------------------------------\nEXPLANATIONS\n------------------------------------------------------------\n- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.\n- The final architecture, agent type and coordination method are selected by maximum accumulated score.\n- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.\n------------------------------------------------------------\nEnd of report\n",
+  "execution": {
+    "command": [
+      "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+      "-f2",
+      "_web_scenario_2_batch.clp"
+    ],
+    "cwd": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система",
+    "batch_file": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\results\\iz1_runs\\scenario_2_run_20260610_185901.clp",
+    "local_batch_file": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\_web_scenario_2_batch.clp",
+    "cmd_file": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\results\\iz1_runs\\scenario_2_run_20260610_185901.cmd",
+    "log_file": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\results\\iz1_runs\\scenario_2_run_20260610_185901.log",
+    "json_file": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\results\\iz1_runs\\scenario_2_run_20260610_185901.json",
+    "elapsed_ms": 9.11,
+    "trace": false,
+    "strategy": "f2-local-cwd",
+    "attempts": [
+      {
+        "name": "f2-local-cwd",
+        "command": [
+          "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe",
+          "-f2",
+          "_web_scenario_2_batch.clp"
+        ],
+        "cwd": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система",
+        "timeout": false,
+        "ok": true,
+        "returncode": 0,
+        "stdout": "%%%%%%:!!!!!!!!!!!**********************************\n$\n\nMASArchitectExpert report\n------------------------------------------------------------\nINPUT PROBLEM\n------------------------------------------------------------\nName: sensor_monitoring\nEnvironment: dynamic\nAgent count: many\nCoordination requirement: distributed\nGoals: common\nCommunication: intensive\nResource conflict: no\nReal-time requirement: yes\nFault tolerance: high\nLearning needed: useful\nHuman control: partial\nPlanning needed: no\nTask distribution: medium\n------------------------------------------------------------\nSCORE TABLE\n------------------------------------------------------------\nArchitecture scores:\n  centralized: 0\n  decentralized: 9\n  hierarchical: 0\n  hybrid: 0\nAgent type scores:\n  reactive: 4\n  intelligent: 0\n  bdi: 0\n  hybrid: 0\n  adaptive: 0\nCoordination scores:\n  cooperative: 3\n  contract-net: 0\n  auction: 0\n  blackboard: 3\n  direct-message: 0\n  negotiation: 0\nProtocol scores:\n  fipa-acl: 3\n------------------------------------------------------------\nFINAL DECISION\n------------------------------------------------------------\nRecommended architecture: decentralized\nRecommended agent type: reactive\nRecommended coordination: cooperative\n------------------------------------------------------------\nRECOMMENDATIONS\n------------------------------------------------------------\n[architecture] decentralized - High fault tolerance is better supported by decentralization.\n[architecture] decentralized - Dynamic distributed tasks require local decision making.\n[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.\n[agent-type] reactive - Dynamic real-time environments require fast reactions.\n[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.\n[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.\n[mitigation] agent-groups - Group agents into local clusters to reduce communication load.\n[coordination] cooperative - Common goals require cooperative coordination.\n[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.\n------------------------------------------------------------\nRISKS\n------------------------------------------------------------\n[high] communication-overload - Many agents with intensive communication can overload channels.\n------------------------------------------------------------\nEXPLANATIONS\n------------------------------------------------------------\n- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.\n- The final architecture, agent type and coordination method are selected by maximum accumulated score.\n- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.\n------------------------------------------------------------\nEnd of report\n",
+        "stderr": "",
+        "elapsed_ms": 9.11
+      }
+    ]
+  },
+  "files": {
+    "scenario": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\scenario_2_sensor_monitoring.clp",
+    "control": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\control_run_scenario_2_sensor_monitoring.txt",
+    "run_commands": "D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\02_ИЗ1_Экспертная_система\\run_scenario_2_sensor_monitoring.txt"
+  }
+}

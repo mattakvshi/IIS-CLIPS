@@ -1,0 +1,318 @@
+MASArchitectExpert web run log
+========================================================================
+Scenario: 1 / Роботизированный склад
+Mode: clips-trace-run
+OK: True
+Return code: 0
+Elapsed ms: 9.82
+Command: ['D:\\КУБИК\\5 курс 2 семак (мага)\\ИИС\\Мои решения\\ИЗ\\tools\\clips\\CLIPSDOS.exe', '-f2', '_web_scenario_1_batch.clp']
+CWD: D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\02_ИЗ1_Экспертная_система
+Batch file: D:\КУБИК\5 курс 2 семак (мага)\ИИС\Мои решения\ИЗ\results\iz1_runs\scenario_1_trace_20260610_183919.clp
+Comparison: Совпадение строк с контрольным выводом: 100.0%.
+
+SUMMARY
+------------------------------------------------------------------------
+{
+  "architecture": "decentralized",
+  "agent_type": "hybrid",
+  "coordination": "contract-net",
+  "recommendations": [
+    {
+      "tag": "architecture",
+      "value": "decentralized",
+      "reason": "High fault tolerance is better supported by decentralization.",
+      "text": "[architecture] decentralized - High fault tolerance is better supported by decentralization."
+    },
+    {
+      "tag": "architecture",
+      "value": "decentralized",
+      "reason": "Dynamic distributed tasks require local decision making.",
+      "text": "[architecture] decentralized - Dynamic distributed tasks require local decision making."
+    },
+    {
+      "tag": "mitigation",
+      "value": "local-decision-making",
+      "reason": "Agents should make local decisions when the environment changes quickly.",
+      "text": "[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly."
+    },
+    {
+      "tag": "agent-type",
+      "value": "reactive",
+      "reason": "Dynamic real-time environments require fast reactions.",
+      "text": "[agent-type] reactive - Dynamic real-time environments require fast reactions."
+    },
+    {
+      "tag": "architecture",
+      "value": "hierarchical",
+      "reason": "Large task distribution can be organized through levels and groups.",
+      "text": "[architecture] hierarchical - Large task distribution can be organized through levels and groups."
+    },
+    {
+      "tag": "architecture",
+      "value": "decentralized",
+      "reason": "Many agents and high fault tolerance reduce dependency on one node.",
+      "text": "[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node."
+    },
+    {
+      "tag": "coordination",
+      "value": "blackboard",
+      "reason": "Blackboard coordination can reduce direct pairwise communication.",
+      "text": "[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication."
+    },
+    {
+      "tag": "mitigation",
+      "value": "agent-groups",
+      "reason": "Group agents into local clusters to reduce communication load.",
+      "text": "[mitigation] agent-groups - Group agents into local clusters to reduce communication load."
+    },
+    {
+      "tag": "coordination",
+      "value": "cooperative",
+      "reason": "Common goals require cooperative coordination.",
+      "text": "[coordination] cooperative - Common goals require cooperative coordination."
+    },
+    {
+      "tag": "agent-type",
+      "value": "intelligent",
+      "reason": "Planning requires internal reasoning and goal analysis.",
+      "text": "[agent-type] intelligent - Planning requires internal reasoning and goal analysis."
+    },
+    {
+      "tag": "agent-type",
+      "value": "hybrid",
+      "reason": "The system needs both quick reactions and planning.",
+      "text": "[agent-type] hybrid - The system needs both quick reactions and planning."
+    },
+    {
+      "tag": "agent-type",
+      "value": "hybrid-agent-architecture",
+      "reason": "Complex behaviour combines learning, planning and reactive execution.",
+      "text": "[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution."
+    },
+    {
+      "tag": "agent-type",
+      "value": "adaptive",
+      "reason": "Learning requirement indicates adaptive agent behaviour.",
+      "text": "[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour."
+    },
+    {
+      "tag": "coordination",
+      "value": "contract-net",
+      "reason": "Contract net protocol is suitable for task allocation.",
+      "text": "[coordination] contract-net - Contract net protocol is suitable for task allocation."
+    },
+    {
+      "tag": "coordination",
+      "value": "auction",
+      "reason": "Resource conflicts can be resolved by auction mechanisms.",
+      "text": "[coordination] auction - Resource conflicts can be resolved by auction mechanisms."
+    },
+    {
+      "tag": "mitigation",
+      "value": "negotiation-protocol",
+      "reason": "Use negotiation rules and priorities for shared resources.",
+      "text": "[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources."
+    },
+    {
+      "tag": "communication-protocol",
+      "value": "fipa-acl",
+      "reason": "Required communication should use a standardized message protocol.",
+      "text": "[communication-protocol] fipa-acl - Required communication should use a standardized message protocol."
+    }
+  ],
+  "risks": [
+    {
+      "tag": "high",
+      "value": "communication-overload",
+      "reason": "Many agents with intensive communication can overload channels.",
+      "text": "[high] communication-overload - Many agents with intensive communication can overload channels."
+    },
+    {
+      "tag": "medium",
+      "value": "resource-deadlock",
+      "reason": "Shared resource conflicts can lead to deadlock or waiting cycles.",
+      "text": "[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles."
+    }
+  ],
+  "explanations": [
+    "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.",
+    "The final architecture, agent type and coordination method are selected by maximum accumulated score.",
+    "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.",
+    "End of report"
+  ],
+  "recommendation_count": 17,
+  "risk_count": 2,
+  "explanation_count": 4
+}
+
+STDOUT
+------------------------------------------------------------------------
+%%%%%%:!!!!!!!!!!!**********************************
+$
+FIRE    1 R01_high_fault_tolerance_decentralized: f-1,*
+==> f-2     (score (category architecture) (value decentralized) (amount 4) (source R01))
+==> f-3     (recommendation (type architecture) (value decentralized) (reason "High fault tolerance is better supported by decentralization."))
+==> f-4     (fired (name R01))
+FIRE    2 R02_dynamic_distributed_decentralized: f-1,*
+==> f-5     (score (category architecture) (value decentralized) (amount 3) (source R02))
+==> f-6     (recommendation (type architecture) (value decentralized) (reason "Dynamic distributed tasks require local decision making."))
+==> f-7     (fired (name R02))
+FIRE    3 R30_dynamic_distributed_local_decision: f-1,*
+==> f-8     (recommendation (type mitigation) (value local-decision-making) (reason "Agents should make local decisions when the environment changes quickly."))
+==> f-9     (fired (name R30))
+FIRE    4 R09_dynamic_real_time_reactive: f-1,*
+==> f-10    (score (category agent-type) (value reactive) (amount 4) (source R09))
+==> f-11    (recommendation (type agent-type) (value reactive) (reason "Dynamic real-time environments require fast reactions."))
+==> f-12    (fired (name R09))
+FIRE    5 R05_many_agents_high_distribution_hierarchical: f-1,*
+==> f-13    (score (category architecture) (value hierarchical) (amount 4) (source R05))
+==> f-14    (recommendation (type architecture) (value hierarchical) (reason "Large task distribution can be organized through levels and groups."))
+==> f-15    (fired (name R05))
+FIRE    6 R08_many_agents_high_fault_tolerance_decentralized: f-1,*
+==> f-16    (score (category architecture) (value decentralized) (amount 2) (source R08))
+==> f-17    (recommendation (type architecture) (value decentralized) (reason "Many agents and high fault tolerance reduce dependency on one node."))
+==> f-18    (fired (name R08))
+FIRE    7 R19_many_intensive_distributed_blackboard: f-1,*
+==> f-19    (score (category coordination) (value blackboard) (amount 3) (source R19))
+==> f-20    (recommendation (type coordination) (value blackboard) (reason "Blackboard coordination can reduce direct pairwise communication."))
+==> f-21    (fired (name R19))
+FIRE    8 R22_many_intensive_communication_overload: f-1,*
+==> f-22    (risk (type communication-overload) (level high) (reason "Many agents with intensive communication can overload channels."))
+==> Activation 0      R27_mitigate_communication_overload: f-22,*
+==> f-23    (fired (name R22))
+FIRE    9 R27_mitigate_communication_overload: f-22,*
+==> f-24    (recommendation (type mitigation) (value agent-groups) (reason "Group agents into local clusters to reduce communication load."))
+==> f-25    (fired (name R27))
+FIRE   10 R15_common_goals_cooperative: f-1,*
+==> f-26    (score (category coordination) (value cooperative) (amount 3) (source R15))
+==> f-27    (recommendation (type coordination) (value cooperative) (reason "Common goals require cooperative coordination."))
+==> f-28    (fired (name R15))
+FIRE   11 R10_planning_intelligent: f-1,*
+==> f-29    (score (category agent-type) (value intelligent) (amount 4) (source R10))
+==> f-30    (recommendation (type agent-type) (value intelligent) (reason "Planning requires internal reasoning and goal analysis."))
+==> f-31    (fired (name R10))
+FIRE   12 R12_real_time_planning_hybrid_agent: f-1,*
+==> f-32    (score (category agent-type) (value hybrid) (amount 4) (source R12))
+==> f-33    (recommendation (type agent-type) (value hybrid) (reason "The system needs both quick reactions and planning."))
+==> f-34    (fired (name R12))
+FIRE   13 R31_complex_behaviour_hybrid_agent_architecture: f-1,*
+==> f-35    (score (category agent-type) (value hybrid) (amount 2) (source R31))
+==> f-36    (recommendation (type agent-type) (value hybrid-agent-architecture) (reason "Complex behaviour combines learning, planning and reactive execution."))
+==> f-37    (fired (name R31))
+<== Activation 0      R31_complex_behaviour_hybrid_agent_architecture: f-1,*
+FIRE   14 R13_learning_adaptive: f-1,*
+==> f-38    (score (category agent-type) (value adaptive) (amount 5) (source R13))
+==> f-39    (recommendation (type agent-type) (value adaptive) (reason "Learning requirement indicates adaptive agent behaviour."))
+==> f-40    (fired (name R13))
+FIRE   15 R16_high_task_distribution_contract_net: f-1,*
+==> f-41    (score (category coordination) (value contract-net) (amount 4) (source R16))
+==> f-42    (recommendation (type coordination) (value contract-net) (reason "Contract net protocol is suitable for task allocation."))
+==> f-43    (fired (name R16))
+FIRE   16 R17_resource_conflict_auction: f-1,*
+==> f-44    (score (category coordination) (value auction) (amount 4) (source R17))
+==> f-45    (recommendation (type coordination) (value auction) (reason "Resource conflicts can be resolved by auction mechanisms."))
+==> f-46    (fired (name R17))
+FIRE   17 R23_resource_conflict_deadlock: f-1,*
+==> f-47    (risk (type resource-deadlock) (level medium) (reason "Shared resource conflicts can lead to deadlock or waiting cycles."))
+==> Activation 0      R28_mitigate_resource_deadlock: f-47,*
+==> f-48    (fired (name R23))
+FIRE   18 R28_mitigate_resource_deadlock: f-47,*
+==> f-49    (recommendation (type mitigation) (value negotiation-protocol) (reason "Use negotiation rules and priorities for shared resources."))
+==> f-50    (fired (name R28))
+FIRE   19 R21_required_or_intensive_fipa_acl: f-1,*
+==> f-51    (score (category protocol) (value fipa-acl) (amount 3) (source R21))
+==> f-52    (recommendation (type communication-protocol) (value fipa-acl) (reason "Required communication should use a standardized message protocol."))
+==> f-53    (fired (name R21))
+FIRE   20 R32_general_explanation: f-1,*
+==> f-54    (explanation (text "The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores."))
+==> f-55    (fired (name R32))
+FIRE   21 R33_score_explanation: f-1,*
+==> f-56    (explanation (text "The final architecture, agent type and coordination method are selected by maximum accumulated score."))
+==> f-57    (fired (name R33))
+FIRE   22 R34_risk_explanation: f-1,*
+==> f-58    (explanation (text "Risk facts explain weak points of the selected configuration and trigger mitigation recommendations."))
+==> f-59    (fired (name R34))
+
+MASArchitectExpert report
+------------------------------------------------------------
+INPUT PROBLEM
+------------------------------------------------------------
+Name: warehouse_robots
+Environment: dynamic
+Agent count: many
+Coordination requirement: distributed
+Goals: common
+Communication: intensive
+Resource conflict: yes
+Real-time requirement: yes
+Fault tolerance: high
+Learning needed: yes
+Human control: partial
+Planning needed: yes
+Task distribution: high
+------------------------------------------------------------
+SCORE TABLE
+------------------------------------------------------------
+Architecture scores:
+  centralized: 0
+  decentralized: 9
+  hierarchical: 4
+  hybrid: 0
+Agent type scores:
+  reactive: 4
+  intelligent: 4
+  bdi: 0
+  hybrid: 6
+  adaptive: 5
+Coordination scores:
+  cooperative: 3
+  contract-net: 4
+  auction: 4
+  blackboard: 3
+  direct-message: 0
+  negotiation: 0
+Protocol scores:
+  fipa-acl: 3
+------------------------------------------------------------
+FINAL DECISION
+------------------------------------------------------------
+Recommended architecture: decentralized
+Recommended agent type: hybrid
+Recommended coordination: contract-net
+------------------------------------------------------------
+RECOMMENDATIONS
+------------------------------------------------------------
+[architecture] decentralized - High fault tolerance is better supported by decentralization.
+[architecture] decentralized - Dynamic distributed tasks require local decision making.
+[mitigation] local-decision-making - Agents should make local decisions when the environment changes quickly.
+[agent-type] reactive - Dynamic real-time environments require fast reactions.
+[architecture] hierarchical - Large task distribution can be organized through levels and groups.
+[architecture] decentralized - Many agents and high fault tolerance reduce dependency on one node.
+[coordination] blackboard - Blackboard coordination can reduce direct pairwise communication.
+[mitigation] agent-groups - Group agents into local clusters to reduce communication load.
+[coordination] cooperative - Common goals require cooperative coordination.
+[agent-type] intelligent - Planning requires internal reasoning and goal analysis.
+[agent-type] hybrid - The system needs both quick reactions and planning.
+[agent-type] hybrid-agent-architecture - Complex behaviour combines learning, planning and reactive execution.
+[agent-type] adaptive - Learning requirement indicates adaptive agent behaviour.
+[coordination] contract-net - Contract net protocol is suitable for task allocation.
+[coordination] auction - Resource conflicts can be resolved by auction mechanisms.
+[mitigation] negotiation-protocol - Use negotiation rules and priorities for shared resources.
+[communication-protocol] fipa-acl - Required communication should use a standardized message protocol.
+------------------------------------------------------------
+RISKS
+------------------------------------------------------------
+[high] communication-overload - Many agents with intensive communication can overload channels.
+[medium] resource-deadlock - Shared resource conflicts can lead to deadlock or waiting cycles.
+------------------------------------------------------------
+EXPLANATIONS
+------------------------------------------------------------
+- The system compares the problem characteristics with knowledge-base rules and accumulates weighted scores.
+- The final architecture, agent type and coordination method are selected by maximum accumulated score.
+- Risk facts explain weak points of the selected configuration and trigger mitigation recommendations.
+------------------------------------------------------------
+End of report
+
+
+STDERR
+------------------------------------------------------------------------
